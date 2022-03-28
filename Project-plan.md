@@ -1,4 +1,4 @@
-## The project
+## What project is this?
 _What is the aim of your project? What question(s) do you want to answer with your research?_
 
 The aim of this project is to revive a sequenced genome of a Durian (Durian zibethinus Musang King) fruit, as neither the fruit itself or any species in its subfamily Helicteroidae has been sequenced before. Two other species in the same order, Malvales, have been sequenced before though, and these are cotton and cacao. Durian fruit has both an interesting odor, an economic value and popular as food in some countries in the world. This makes the fruit interesting to investigate more. Something that can be tried to answer during this project is what genes causes the special odor of the fruit, and how the relationship to cacao and cotton looks, as well as how the processes of for example ripening works.
