@@ -24,7 +24,7 @@ Below the checkpoints that will be followed during the project are presented. Fr
 7. 18/5: Hand in presentation + GitHub
 8. 24/5: Give the presentation
 
-## The data of the project
+## The data in the project
 _What types of data will you be handling? How much space do you need in order to store the data? (You might not know that in advance, but pay attention to this as you work and manage your available space!)_
 _Gör ett table med tissue och data_
 
