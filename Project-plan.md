@@ -5,12 +5,12 @@ The aim of this project is to recive a sequenced genome of a Durian (Durian zibe
 **Fler frågor att besvara???**
 
 ## Planned analyses to use
-_What type of analyses will you perform in order to answer these questions? And in which order? Which softwares will you use? Are there any time bottlenecks? If so, can you identify any analyses that will require longer times?_
+The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project.
 
-The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the analysis and the right box beside reference to which software will be used for that analysis. Also, there is a hourglass in those steps that takes a lot of time to perform and therefore might be a bottleneck during the project.
+<img width="538" alt="Skärmavbild 2022-03-29 kl  14 17 08" src="https://user-images.githubusercontent.com/78079034/160609268-1043c2e8-5d1a-49a3-a8ff-42c0322458fa.png">
+Figure 1. Workflow of the analysis steps in the project with the used software to the right.
 
-**Lägg in bilden! Kolla så den stämmer med den beskrivande texten ovan! Kommentera ngt mer om bottlenecks!**
-
+The steps that might be bottlenecks are the genome assembly with Cane that can take 17 hours, also the mapping with BWA which can take one hour.
 ## Time plan
 _What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? **When do you need to have finished running all the softwares so you can start to analyze the data?**_
 
