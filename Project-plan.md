@@ -1,14 +1,14 @@
 ## What project is this?
-The aim of this project is to recive a sequenced genome of a Durian (Durian zibethinus Musang King) fruit, as neither the fruit itself or any species in its subfamily Helicteroidae has been sequenced before. Two other species in the same order, Malvales, have been sequenced before though, and these are cotton and cacao. Durian fruit has both an interesting odor, an economic value and popular as food in some countries in the world. This makes the fruit interesting to investigate more. Something that can be tried to answer during this project is what genes causes the special odor of the fruit, and how the relationship to cacao and cotton looks, as well as how the processes of for example ripening works.
+The aim of this project is to recive a sequenced genome of a Durian (Durian zibethinus Musang King) fruit, as neither the fruit itself or any species in its subfamily Helicteroidae has been sequenced before. Two other species in the same order, Malvales, have been sequenced before though, these are cotton and cacao. Durian fruit has both an interesting odor, an economic value and popular as food in some countries in the world. This makes the fruit interesting to investigate more. Something that can be tried to answer during this project is what genes causes the special odor of the fruit, and how the relationship to cacao and cotton looks, as well as how the processes of for example ripening works.
 
 ## Planned analyses to use
-The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project.
+The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project. The output and input format of some specific steps are also stated between the analysis steps.
 
 <img width="482" alt="Skärmavbild 2022-03-29 kl  15 05 31" src="https://user-images.githubusercontent.com/78079034/160617796-ba189af6-2b3d-45c6-b0fb-88a8e2f3d458.png">
 
 Figure 1. Workflow of the analysis steps in the project with the used software to the right.
 
-The steps that might be bottlenecks are the genome assembly with Cane that can take 17 hours, also the mapping with BWA which can take one hour.
+The steps that might be bottlenecks are the genome assembly with the software Cane that can take 17 hours, also the mapping with BWA which can take one hour.
 
 ## Time plan
 Below the checkpoints that will be followed during the project are presented. From the start of this project plan, to the end of the presentation of the project.
@@ -27,9 +27,9 @@ The data consist of DNA samples taken from the the fruit stalk of Durian zibethi
 The used data will probably take a lot memory to store as it is from an eukaryot organism and is whole genome sequenced. To make this possible to use without exceeding the 32 GB memory available symbolic links to the data will be used to avoid copying the raw data. Large files will also be compressed. In case the available space is allocated anyway, an extra folder will be created in the project directory to store some of my data in.
 
 ## Organization during the project
-The metadata will be stored in a well structured excel spreadsheet to. The spreadsheet will be structured a way such that it will be possible for a computer to read the table.
+The metadata will be stored in an excel spreadsheet. The spreadsheet will be well structured a way such that it will be possible for a computer to read the table.
 
-The organisation of the working directory will be divided into two main folders. One folder for larger data were there is no possibility to edit the files. The other folder will contain code and smaller files such as figures and results. Subfolders will be created to structure the data in each of the main folders.
+The organisation of the project directory will be divided into two main folders. One folder for larger data were there is no possibility to edit the files. The other folder will contain code and smaller files such as figures and results. Subfolders will be created to structure the data in each of the main folders.
 
 Some things will be keept in mind to keep a good organisation, that is...
 * to use informative names.
