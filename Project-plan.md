@@ -6,19 +6,17 @@ The analyses that will be performed, and in what order, can be seen in the figur
 
 <img width="482" alt="Skärmavbild 2022-03-29 kl  15 05 31" src="https://user-images.githubusercontent.com/78079034/160617796-ba189af6-2b3d-45c6-b0fb-88a8e2f3d458.png">
 
-Figure 1. Workflow of the analysis steps in the project with the used software to the right. **ÄNDRA BILDEN**
+Figure 1. Workflow of the analysis steps in the project with the used software to the right.
 
 The steps that might be bottlenecks are the genome assembly with Cane that can take 17 hours, also the mapping with BWA which can take one hour.
 
 ## Time plan
-**When do you need to have finished running all the softwares so you can start to analyze the data?**
-
 Below the checkpoints that will be followed during the project are presented. From the start of this project plan, to the end of the presentation of the project.
 1. 29/3: Project plan
-2. 8/4: Compulsory computer lab
+2. 8/4: Compulsory computer lab, finished organizing repository + started running software
 3. 19/4: Genome assembly
 4. 28/4: RNA mapping
-5. 11/5: Annotation
+5. 11/5: Annotation + finished will running softwares
 6. 13/5: Compulsory computer lab, be as finished as possible
 7. 18/5: Hand in presentation + GitHub
 8. 24/5: Give the presentation
