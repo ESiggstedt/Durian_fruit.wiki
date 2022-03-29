@@ -4,9 +4,9 @@ The aim of this project is to recive a sequenced genome of a Durian (Durian zibe
 ## Planned analyses to use
 The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project.
 
-<img width="538" alt="Skärmavbild 2022-03-29 kl  14 17 08" src="https://user-images.githubusercontent.com/78079034/160609268-1043c2e8-5d1a-49a3-a8ff-42c0322458fa.png">
+<img width="482" alt="Skärmavbild 2022-03-29 kl  15 05 31" src="https://user-images.githubusercontent.com/78079034/160617796-ba189af6-2b3d-45c6-b0fb-88a8e2f3d458.png">
 
-Figure 1. Workflow of the analysis steps in the project with the used software to the right.
+Figure 1. Workflow of the analysis steps in the project with the used software to the right. **ÄNDRA BILDEN**
 
 The steps that might be bottlenecks are the genome assembly with Cane that can take 17 hours, also the mapping with BWA which can take one hour.
 
@@ -17,19 +17,18 @@ Below the checkpoints that will be followed during the project are presented. Fr
 1. 29/3: Project plan
 2. 8/4: Compulsory computer lab
 3. 19/4: Genome assembly
-4. 28/4: Annotation
-5. 11/5: RNA mapping
+4. 28/4: RNA mapping
+5. 11/5: Annotation
 6. 13/5: Compulsory computer lab, be as finished as possible
 7. 18/5: Hand in presentation + GitHub
 8. 24/5: Give the presentation
 
 ## The data in the project
-The data consist of DNA samples taken from the XX of Durian zibethinus Musang King, which has been analysed with Illumina producing short reads, and also with PacBio producing long reads. Above this samples has been taken from the XX, XX and XX were transcriptome data (RNA) were collected and analysed with Illumina.
+The data consist of DNA samples taken from the the fruit stalk of Durian zibethinus Musang King, which has been analysed with Illumina producing short reads, and also with PacBio producing long reads. Above this samples has been taken from the leaf, root, stem and aril were transcriptome data (RNA) were collected and analysed with Illumina. Some aril samples were also taken from Durian zibethinus Monthong for transcriptome data.
 
 The used data will probably take a lot memory to store as it is from an eukaryot organism and is whole genome sequenced. To make this possible to use without exceeding the 32 GB memory available symbolic links to the data will be used to avoid copying the raw data. Large files will also be compressed. In case the available space is allocated anyway, an extra folder will be created in the project directory to store some of my data in.
 
 ## Organization during the project
-_**Get familiar with data!**_
 The metadata will be stored in a well structured excel spreadsheet to. The spreadsheet will be structured a way such that it will be possible for a computer to read the table.
 
 The organisation of the working directory will be divided into two main folders. One folder for larger data were there is no possibility to edit the files. The other folder will contain code and smaller files such as figures and results. Subfolders will be created to structure the data in each of the main folders.
