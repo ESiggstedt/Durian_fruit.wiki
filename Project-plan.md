@@ -1,18 +1,17 @@
 ## What project is this?
-_What is the aim of your project? What question(s) do you want to answer with your research?_
-
 The aim of this project is to recive a sequenced genome of a Durian (Durian zibethinus Musang King) fruit, as neither the fruit itself or any species in its subfamily Helicteroidae has been sequenced before. Two other species in the same order, Malvales, have been sequenced before though, and these are cotton and cacao. Durian fruit has both an interesting odor, an economic value and popular as food in some countries in the world. This makes the fruit interesting to investigate more. Something that can be tried to answer during this project is what genes causes the special odor of the fruit, and how the relationship to cacao and cotton looks, as well as how the processes of for example ripening works.
-**Fler frågor att besvara???**
 
 ## Planned analyses to use
 The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project.
 
 <img width="538" alt="Skärmavbild 2022-03-29 kl  14 17 08" src="https://user-images.githubusercontent.com/78079034/160609268-1043c2e8-5d1a-49a3-a8ff-42c0322458fa.png">
+
 Figure 1. Workflow of the analysis steps in the project with the used software to the right.
 
 The steps that might be bottlenecks are the genome assembly with Cane that can take 17 hours, also the mapping with BWA which can take one hour.
+
 ## Time plan
-_What is the time frame for your project? Can you define some time checkpoints for when you should have finished certain analyses? **When do you need to have finished running all the softwares so you can start to analyze the data?**_
+**When do you need to have finished running all the softwares so you can start to analyze the data?**
 
 Below the checkpoints that will be followed during the project are presented. From the start of this project plan, to the end of the presentation of the project.
 1. 29/3: Project plan
@@ -25,14 +24,13 @@ Below the checkpoints that will be followed during the project are presented. Fr
 8. 24/5: Give the presentation
 
 ## The data in the project
-_What types of data will you be handling? How much space do you need in order to store the data? (You might not know that in advance, but pay attention to this as you work and manage your available space!)_
-_Gör ett table med tissue och data_
+The data consist of DNA samples taken from the XX of Durian zibethinus Musang King, which has been analysed with Illumina producing short reads, and also with PacBio producing long reads. Above this samples has been taken from the XX, XX and XX were transcriptome data (RNA) were collected and analysed with Illumina.
 
+The used data will probably take a lot memory to store as it is from an eukaryot organism and is whole genome sequenced. To make this possible to use without exceeding the 32 GB memory available symbolic links to the data will be used to avoid copying the raw data. Large files will also be compressed. In case the available space is allocated anyway, an extra folder will be created in the project directory to store some of my data in.
 
 ## Organization during the project
-_How will you organize your data? (see “Project Organization”)_
-
-_**Göra spreadsheet med metadata! Get familiar with data!**_
+_**Get familiar with data!**_
+The metadata will be stored in a well structured excel spreadsheet to. The spreadsheet will be structured a way such that it will be possible for a computer to read the table.
 
 The organisation of the working directory will be divided into two main folders. One folder for larger data were there is no possibility to edit the files. The other folder will contain code and smaller files such as figures and results. Subfolders will be created to structure the data in each of the main folders.
 
