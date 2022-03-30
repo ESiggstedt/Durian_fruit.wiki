@@ -1,8 +1,8 @@
-_A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on:
-* methods you are using
-* the results you got
-* a short discussion about them
-* etc_
+_A section for each analysis you run (quality control, assembly, RNA mapping, etc) with explanations on:_
+* _methods you are using_
+* _the results you got_
+* _a short discussion about them_
+* _etc_
 
 # Illumina DNA reads
 ## Quality Check - Illumina DNA reads
