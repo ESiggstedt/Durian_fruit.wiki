@@ -6,7 +6,10 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 
 # Illumina DNA reads
 ## Quality Check - Illumina DNA reads
+The software FastQC were run when standing in the folder with illumina sequences with the following command:
+fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina *
 
+The resulting files are then downloaded to the local computer and opened in the web browser for visualisation.
 ## Trimming - Illumina DNA reads
 
 ## Quality Check - Illumina DNA reads
