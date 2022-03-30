@@ -29,7 +29,10 @@ The used data will probably take a lot memory to store as it is from an eukaryot
 ## Organization during the project
 The metadata will be stored in an excel spreadsheet. The spreadsheet will be well structured a way such that it will be possible for a computer to read the table.
 
-The organisation of the project directory will be divided into two main folders. One folder for larger data were there is no possibility to edit the files. The other folder will contain code and smaller files such as figures and results. Subfolders will be created to structure the data in each of the main folders.
+The organisation of the project directory will be divided into three main folders. One folder, Data, for larger data were there is no possibility to edit the files. Another folder, Analyses, will contain code and smaller files such as figures and results. A third folder, Code, which will contain code scripts used in the project. Subfolders will be created to structure the data in each of the main folders.
+
+<img width="686" alt="Skärmavbild 2022-03-30 kl  16 38 34" src="https://user-images.githubusercontent.com/78079034/160864822-720f8a0c-d2df-4489-9d51-ca2add61cef2.png">
+
 
 Some things will be keept in mind to keep a good organisation, that is...
 * to use informative names.
