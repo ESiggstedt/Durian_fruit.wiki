@@ -5,7 +5,7 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _etc_
 
 # Quality Checks
-The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below. After that the resulting html files were downloaded to the local computer and opened in the web browser for visualisation.
+The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below.
 
 ### Quality Check - Illumina DNA reads
 /home/ellens/Durian_fruit/Data/Raw_data/illumina_data
@@ -21,6 +21,10 @@ fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio *
 /home/ellens/Durian_fruit/Data/Raw_data/transcriptome/untrimmed
 
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome *
+
+After that the resulting html files were downloaded to the local computer and opened in the web browser for visualisation. The files are downloaded with the following command in the terminal of the local computer as an example for one of the resulting files of the Illumina DNA quality check.
+
+rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/SRR6058604_scaffold_11.2U_fastqc.html .
 
 ## Trimming - Illumina DNA reads
 
