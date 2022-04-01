@@ -17,6 +17,9 @@ The resulting files are then downloaded to the local computer and opened in the 
 
 # PacBio DNA reads
 ## Quality Check - PacBio DNA data
+In a similar way as for the Illumina DNA reads the quality check of PacBio DNA reads were performed by using this command when standing in the folder with PacBio DNA reads:
+
+fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio *
 
 ## Genome Assembly  - PacBio DNA reads
 
@@ -30,6 +33,9 @@ The resulting files are then downloaded to the local computer and opened in the 
 
 # Illumina Transcriptome reads
 ## Quality Check - Illumina Transcriptome data
+The quality check were performed with this command when standing in the folder with Illumina reads of the transcriptome:
+
+fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome *
 
 ## Trimming - Illumina Transcriptome data
 
@@ -42,3 +48,7 @@ The resulting files are then downloaded to the local computer and opened in the 
 ## Function Annotation
 
 ## Differential Expression Analysis
+
+# Loading modules
+Module load bioinfo-tools
+Module load FastQC
