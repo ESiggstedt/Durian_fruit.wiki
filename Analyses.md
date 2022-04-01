@@ -9,14 +9,17 @@ The software FastQC were run when standing in the folder with the reads that wil
 
 ### Quality Check - Illumina DNA reads
 /home/ellens/Durian_fruit/Data/Raw_data/illumina_data
+
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina *
 
-## Quality Check - PacBio DNA data
+### Quality Check - PacBio DNA data
 /home/ellens/Durian_fruit/Data/Raw_data/pacbio_data
+
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio *
 
-## Quality Check - Illumina Transcriptome data
+### Quality Check - Illumina Transcriptome data
 /home/ellens/Durian_fruit/Data/Raw_data/transcriptome/untrimmed
+
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome *
 
 ## Trimming - Illumina DNA reads
