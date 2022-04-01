@@ -4,22 +4,26 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _a short discussion about them_
 * _etc_
 
-# Illumina DNA reads
-## Quality Check - Illumina DNA reads
-The software FastQC were run when standing in the folder with illumina sequences with the following command:
+# Quality Checks
+The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below. After that the resulting html files were downloaded to the local computer and opened in the web browser for visualisation.
 
+### Quality Check - Illumina DNA reads
+/home/ellens/Durian_fruit/Data/Raw_data/illumina_data
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina *
 
-The resulting files are then downloaded to the local computer and opened in the web browser for visualisation.
+## Quality Check - PacBio DNA data
+/home/ellens/Durian_fruit/Data/Raw_data/pacbio_data
+fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio *
+
+## Quality Check - Illumina Transcriptome data
+/home/ellens/Durian_fruit/Data/Raw_data/transcriptome/untrimmed
+fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome *
+
 ## Trimming - Illumina DNA reads
 
 ## Quality Check - Illumina DNA reads
 
 # PacBio DNA reads
-## Quality Check - PacBio DNA data
-In a similar way as for the Illumina DNA reads the quality check of PacBio DNA reads were performed by using this command when standing in the folder with PacBio DNA reads:
-
-fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio *
 
 ## Genome Assembly  - PacBio DNA reads
 
@@ -32,10 +36,6 @@ fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio *
 ## Assembly Evaluation - DNA
 
 # Illumina Transcriptome reads
-## Quality Check - Illumina Transcriptome data
-The quality check were performed with this command when standing in the folder with Illumina reads of the transcriptome:
-
-fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome *
 
 ## Trimming - Illumina Transcriptome data
 
