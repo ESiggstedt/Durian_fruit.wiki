@@ -24,7 +24,7 @@ Below the checkpoints that will be followed during the project are presented. Fr
 ## The data in the project
 The data consist of DNA samples taken from the the fruit stalk of Durian zibethinus Musang King, which has been analysed with Illumina producing short reads, and also with PacBio producing long reads. Above this samples has been taken from the leaf, root, stem and aril were transcriptome data (RNA) were collected and analysed with Illumina. Some aril samples were also taken from Durian zibethinus Monthong for transcriptome data. This is presented in the table below.
 
-<img width="583" alt="Skärmavbild 2022-04-07 kl  16 06 52" src="https://user-images.githubusercontent.com/78079034/162218487-24537dd2-9e92-4841-9977-84ebddd1711a.png">
+<img width="580" alt="Skärmavbild 2022-04-07 kl  16 08 39" src="https://user-images.githubusercontent.com/78079034/162218748-2f5f595a-743c-4e80-b2a8-914ad71863e6.png">
 
 The used data will probably take a lot memory to store as it is from an eukaryot organism and is whole genome sequenced. To make this possible to use without exceeding the 32 GB memory available symbolic links to the data will be used to avoid copying the raw data. Large files will also be compressed. In case the available space is allocated anyway, an extra folder will be created in the project directory to store some of my data in.
 
