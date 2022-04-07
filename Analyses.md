@@ -4,7 +4,9 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _a short discussion about them_
 * _etc_
 
-# Quality Checks
+# Preprocessing
+
+## Quality Checks
 The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below.
 
 ### Quality Check - Illumina DNA reads
