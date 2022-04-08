@@ -4,7 +4,7 @@ The aim of this project is to recive a sequenced genome of a Durian (Durian zibe
 ## Planned analyses to use
 The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project. The trimming and second quality check of Illumina DNA will be skipped as it already has been done, these steps are marked with parenthesis. The output and input format of some specific steps are also stated between the analysis steps.
 
-<img width="552" alt="Skärmavbild 2022-04-08 kl  16 49 12" src="https://user-images.githubusercontent.com/78079034/162463987-6510198f-ea0b-4156-9f79-9d2854b342de.png">
+<img width="544" alt="Skärmavbild 2022-04-08 kl  17 28 54" src="https://user-images.githubusercontent.com/78079034/162474126-84709c01-50f0-4ae1-973f-70886ecff7e8.png">
 
 Figure 1. Workflow of the analysis steps in the project with the used software to the right.
 
