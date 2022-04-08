@@ -48,6 +48,11 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
 
 ## Quality Check - Illumina Transcriptome data
+The quality check of the trimmed Illumina transcriptome reads were performed while standing in the folder were the resulting files were supposed be placed. The following command were used.
+
+06_qualitycontrol_trimmed_transcriptome]$ fastqc -t 2 -q -o . /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/*
+
+The files were then downloaded to the local computer in the same way as for previous quality checks.
 
 ## Mapping - Transcriptome and DNA
 
@@ -59,4 +64,5 @@ The trimming on Illumina reads of transcriptome data were performed with the scr
 
 # Loading modules
 Module load bioinfo-tools
+
 Module load FastQC
