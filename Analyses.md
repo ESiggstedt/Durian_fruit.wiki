@@ -43,6 +43,7 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 ## Assembly Evaluation - DNA
 
 # Illumina Transcriptome reads
+The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads.
 
 ## Trimming - Illumina Transcriptome data
 The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
