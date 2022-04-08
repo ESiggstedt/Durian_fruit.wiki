@@ -2,9 +2,9 @@
 The aim of this project is to recive a sequenced genome of a Durian (Durian zibethinus Musang King) fruit, as neither the fruit itself or any species in its subfamily Helicteroidae has been sequenced before. Two other species in the same order, Malvales, have been sequenced before though, these are cotton and cacao. Durian fruit has both an interesting odor, an economic value and popular as food in some countries in the world. This makes the fruit interesting to investigate more. Something that can be tried to answer during this project is what genes causes the special odor of the fruit, and how the relationship to cacao and cotton looks, as well as how the processes of for example ripening works.
 
 ## Planned analyses to use
-The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project. The output and input format of some specific steps are also stated between the analysis steps.
+The analyses that will be performed, and in what order, can be seen in the figure below. Each left box represents the performed analysis in that step, and the right box beside reference to which software will be used for this. Also, there is a hourglass in those steps that takes a lot of time (takes one hour or more) to perform and therefore might be a bottleneck during the project. The trimming and second quality check of Illumina DNA will be skipped as it already has been done, these steps are marked with parenthesis. The output and input format of some specific steps are also stated between the analysis steps.
 
-<img width="482" alt="Skärmavbild 2022-03-29 kl  15 05 31" src="https://user-images.githubusercontent.com/78079034/160617796-ba189af6-2b3d-45c6-b0fb-88a8e2f3d458.png">
+<img width="520" alt="Skärmavbild 2022-04-08 kl  14 03 52" src="https://user-images.githubusercontent.com/78079034/162431974-6066fb1f-d5aa-4122-b89a-ef8ecc2c3359.png">
 
 Figure 1. Workflow of the analysis steps in the project with the used software to the right.
 
