@@ -5,7 +5,7 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _etc_
 
 # Preprocessing
-One scaffold is chosen to use during the project, the scaffold labeled with "06" is chosen.
+One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen.
 
 ## Quality Checks
 The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below.
