@@ -32,7 +32,7 @@ rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_quali
 # PacBio DNA reads
 
 ## Genome Assembly - PacBio DNA reads
-The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh. This script uses the software Canu to do the assembly.
+The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh which can be found in the code tab in this repository. This script uses the software Canu to do the assembly.
 
 ## Mapping - PacBio and Illumina DNA reads
 
@@ -46,7 +46,7 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads.
 
 ## Trimming - Illumina Transcriptome data
-The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
+The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters. The script can be found in the code tab in this repository.
 
 ## Quality Check - Illumina Transcriptome data
 The quality check of the trimmed Illumina transcriptome reads were performed while standing in the folder were the resulting files were supposed be placed. The following command were used.
