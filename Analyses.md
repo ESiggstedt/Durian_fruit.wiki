@@ -29,10 +29,6 @@ After that the resulting html files were downloaded to the local computer and op
 
 rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/SRR6058604_scaffold_10.1P_fastqc.html .
 
-## Trimming - Illumina DNA reads
-
-## Quality Check - Illumina DNA reads
-
 # PacBio DNA reads
 
 ## Genome Assembly - PacBio DNA reads
@@ -49,6 +45,7 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 # Illumina Transcriptome reads
 
 ## Trimming - Illumina Transcriptome data
+The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
 
 ## Quality Check - Illumina Transcriptome data
 
