@@ -38,9 +38,9 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 
 ## Correct Assembly - DNA
 
-## Remove Repeats - DNA
-
 ## Assembly Evaluation - DNA
+
+## Remove Repeats - DNA
 
 # Illumina Transcriptome reads
 The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads.
