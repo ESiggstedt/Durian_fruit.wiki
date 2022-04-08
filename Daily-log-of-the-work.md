@@ -6,3 +6,6 @@ Setting up the structure of the wiki page, repository on Uppmax. Running quality
 
 ### 1/4
 Running quality check on PacBio DNA reads, Illumina DNA reads and Illumina transcriptomic data. Downloading the resulting files to the local computer to study them.
+
+### 8/4
+Running genome assembly on the PacBio DNA reads, also trimming the Illumina transcriptome reads.
