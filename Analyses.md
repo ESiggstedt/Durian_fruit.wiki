@@ -47,7 +47,7 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 ## Trimming - Illumina Transcriptome data
 The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
 
-´´´
+```
 #!/bin/bash -l
 #SBATCH -A uppmax2022-2-5
 #SBATCH -M snowy
@@ -67,7 +67,7 @@ trimmomatic PE -threads 4 \
 /home/ellens/Durian_fruit/Data/Raw_data/transcriptome/untrimmed/SRR6040095_scaffold_10.2.fastq.gz \
 -baseout /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/trimmed_transcriptomes_scaffold_10 \
 ILLUMINACLIP:/sw/bioinfo/trimmomatic/0.39/snowy/adapters/TruSeq3-PE.fa:2:30:10 LEADING:3 TRAILING:3 SLIDINGWINDOW:4:15 MINLEN:36
-´´´
+```
 
 ## Quality Check - Illumina Transcriptome data
 
