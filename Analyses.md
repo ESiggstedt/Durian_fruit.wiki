@@ -35,7 +35,7 @@ rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_quali
 The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh which can be found in the code tab in this repository. This script uses the software Canu to do the assembly.
 
 ## Mapping - PacBio and Illumina DNA reads
-By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead om sam format for further analysis.
+By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead om sam format for further analysis, this were done using the software samtools.
 
 ## Correct Assembly - DNA
 
