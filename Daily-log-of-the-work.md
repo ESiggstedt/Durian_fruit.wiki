@@ -9,3 +9,6 @@ Running quality check on PacBio DNA reads, Illumina DNA reads and Illumina trans
 
 ### 8/4
 Running genome assembly on the PacBio DNA reads. Trimming of the Illumina transcriptome reads and quality check after that were also performed.
+
+### 19/4
+Performing the mapping of the assembled PacBio reads as a reference with the Illumina DNA reads, and converting the resulting files to bam files for further analysis.
