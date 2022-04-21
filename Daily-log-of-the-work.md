@@ -12,3 +12,6 @@ Running genome assembly on the PacBio DNA reads. Trimming of the Illumina transc
 
 ### 19/4
 Performing the mapping of the assembled PacBio reads as a reference with the Illumina DNA reads, and converting the resulting files sam to bam files, sorting and indexing them for further analysis.
+
+### 21/4
+Running Pilon to correct the assembly.
