@@ -38,6 +38,7 @@ The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash
 By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead om sam format, sorted and indexed for further analysis. These lastly mentioned steps were done using the software samtools with the tools sort and index. These commands can also be seen in the script.
 
 ## Correct Assembly - DNA
+The software Pilon is used to correct the assembly. The script for doing this can be found in the code tab in this repository and is named Correct_assembly_DNA.sh.
 
 ## Assembly Evaluation - DNA
 
