@@ -43,7 +43,7 @@
 
 **Why do you think your assembly is better/worse than the public one?**
 
-**When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.**
+**(When running metaQuast for a metagenome, it may happen that very few contigs map back to the reference genomes.)**
 **- Is this expected?**
 **- Does that mean your assembly is bad? Why?**
 
@@ -54,7 +54,7 @@
 
 **Do the numbers add up? Is this expected? What does it mean?**
 
-## Binning evaluation
+## (Binning evaluation)
 **How does CheckM estimate completeness of your genomes? And the contamination values? Do you think this reflects the actual completeness and contamination of your genomes?**
 
 **What is the difference between the estimates of “contamination” and “heterogeneity”?**
@@ -76,7 +76,7 @@
 
 **How comparable are the results obtained from two different structural annotation softwares?**
 
-## Homology search
+## (Homology search)
 **How relevant is the output format that you choose?**
 
 **How do the resulting hits vary when you change the minimum e-value?**
@@ -85,7 +85,7 @@
 
 **How important is the number of threads when you blast against a database, or against a particular sequence?**
 
-## Phylogenetic placement
+## (Phylogenetic placement)
 **How precise are the taxonomic ID’s you got?**
 **- How could you improve them?**
 **- What are the implications of erroneous IDs to the analyses?**
@@ -119,7 +119,7 @@
 ## Read counting
 **What is the distribution of the counts per gene? Are most genes expressed? How many counts would indicate that a gene is expressed?**
 
-**In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?**
+**(In the metagenomics project, the data doesn’t offer enough statistical power for a differential expression analysis. Why not? What can you still tell from the data only from the read counts?)**
 
 ## Expression analyses
 **If your expression results differ from those in the published article, why could it be?**
