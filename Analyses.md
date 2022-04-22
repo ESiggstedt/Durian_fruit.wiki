@@ -41,6 +41,7 @@ By creating an index with the resulting file from the assembly, the mapping were
 The software Pilon is used to correct the assembly. The script for doing this can be found in the code tab in this repository and is named Correct_assembly_DNA.sh.
 
 ## Assembly Evaluation - DNA
+By using the software Quast the corrected assembly is evaluated. The script for performing this is named Assembly_evaluation_DNA.sh and can be found in the code tab in this repository.
 
 ## Remove Repeats - DNA
 
