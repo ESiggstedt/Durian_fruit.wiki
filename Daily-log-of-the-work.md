@@ -15,3 +15,6 @@ Performing the mapping of the assembled PacBio reads as a reference with the Ill
 
 ### 21/4
 Running Pilon to correct the assembly.
+
+### 22/4
+Running Quast to evaluate the corrected assembly.
