@@ -18,3 +18,6 @@ Running Pilon to correct the assembly.
 
 ### 22/4
 Running Quast to evaluate the corrected assembly.
+
+### 24/4
+Running RepeatMasker to remove repeats in the corrected assembly. Running star to map the transcriptome with the DNA were repeats have been removed.
