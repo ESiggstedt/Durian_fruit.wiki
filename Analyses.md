@@ -44,7 +44,7 @@ The software Pilon is used to correct the assembly. The script for doing this ca
 By using the software Quast the corrected assembly is evaluated. The script for performing this is named Assembly_evaluation_DNA.sh and can be found in the code tab in this repository.
 
 ## Remove Repeats - DNA
-The RepeatMasker tool is used online in the web browser with Basic Option for analysis. The parameters used is default (RMBlast as search engine), DNA source is specified as Durian Fruit.
+The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Durio zibethinus (Durian fruit). The software is run with the script Remove_repeats_DNA.sh which can be found in the code tab here on the repository.
 
 # Illumina Transcriptome reads
 The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads.
