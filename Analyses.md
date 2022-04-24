@@ -60,6 +60,7 @@ The quality check of the trimmed Illumina transcriptome reads were performed whi
 The files were then downloaded to the local computer in the same way as for previous quality checks.
 
 ## Mapping - Transcriptome and DNA
+Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed.
 
 ## Structural Annotation
 
