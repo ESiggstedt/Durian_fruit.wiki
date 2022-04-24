@@ -16,7 +16,7 @@ Below the checkpoints that will be followed during the project are presented. Fr
 2. 8/4: Compulsory computer lab, finished organizing repository + started running software
 3. 19/4: Genome assembly
 4. 28/4: RNA mapping
-5. 11/5: Annotation + finished will running softwares
+5. 11/5: Annotation + finished with running softwares
 6. 13/5: Compulsory computer lab, be as finished as possible
 7. 18/5: Hand in presentation + GitHub
 8. 24/5: Give the presentation
