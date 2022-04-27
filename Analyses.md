@@ -29,6 +29,8 @@ After that the resulting html files were downloaded to the local computer and op
 
 rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/SRR6058604_scaffold_10.1P_fastqc.html .
 
+Also, the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting files were downloaded to the local computer in a similar way as for each quality control file.
+
 # PacBio DNA reads
 
 ## Genome Assembly - PacBio DNA reads
