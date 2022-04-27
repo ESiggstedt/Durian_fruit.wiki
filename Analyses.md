@@ -65,6 +65,7 @@ The files were then downloaded to the local computer in the same way as for prev
 Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed.
 
 ## Structural Annotation
+Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no parameter selected for this (which should have been done for soft masked data).
 
 ## Function Annotation
 
