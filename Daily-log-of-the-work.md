@@ -21,3 +21,6 @@ Running Quast to evaluate the corrected assembly.
 
 ### 24/4
 Running RepeatMasker to remove repeats in the corrected assembly. Running star to map the transcriptome with the DNA were repeats have been removed.
+
+### 27/4
+Running MultiQC to collect the quality check files from Illumina DNA, PacBio DNA, trimmed and untrimmed Illumina transcriptome data.
