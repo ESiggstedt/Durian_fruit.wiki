@@ -32,7 +32,8 @@ rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_quali
 Also, the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting files were downloaded to the local computer in a similar way as for each quality control file.
 
 Illumina DNA:
-<img width="300" alt="Skärmavbild 2022-04-27 kl  14 58 13" src="https://user-images.githubusercontent.com/78079034/165523198-00661604-10cd-4d8d-a269-fa1b76f7daa6.png">
+
+<img width="500" alt="Skärmavbild 2022-04-27 kl  14 58 13" src="https://user-images.githubusercontent.com/78079034/165523198-00661604-10cd-4d8d-a269-fa1b76f7daa6.png">
 
 
 # PacBio DNA reads
