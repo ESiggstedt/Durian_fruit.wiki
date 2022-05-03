@@ -24,3 +24,6 @@ Running RepeatMasker to remove repeats in the corrected assembly. Running star t
 
 ### 27/4
 Running MultiQC to collect the quality check files from Illumina DNA, PacBio DNA, trimmed and untrimmed Illumina transcriptome data. Re-running star in a correct way. Preparing for running Braker.
+
+### 3/5
+Running star again due to some trouble. Converting resulting files to bam format.
