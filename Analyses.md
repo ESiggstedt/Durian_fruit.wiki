@@ -72,6 +72,10 @@ Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository
 ## Structural Annotation
 Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no parameter selected for this (which should have been done for soft masked data).
 
+module load augustus/20200915-ed0cb90
+The following command were run when standing in /home/ellens/Durian_fruit/Analyses/12_Structural_annotation to copy the configuration file to the personal directory.
+source $AUGUSTUS_CONFIG_COPY
+
 ## Function Annotation
 
 ## Differential Expression Analysis
