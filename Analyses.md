@@ -67,7 +67,7 @@ The quality check of the trimmed Illumina transcriptome reads were performed whi
 The files were then downloaded to the local computer in the same way as for previous quality checks.
 
 ## Mapping - Transcriptome and DNA
-Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed.
+Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed. Then the script Convert_Mapped_DNA_transcriptome.sh were run to convert the generated sam files to bam format for further analysis.
 
 ## Structural Annotation
 Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no parameter selected for this (which should have been done for soft masked data).
