@@ -3,7 +3,7 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _the results you got_
 * _a short discussion about them_
 
-This command is included before all the analyses to load the bioinformatic tools to be able to load other modules: "Module load bioinfo-tools".
+This command is included before all the analyses to load the bioinformatic tools to be able to load other modules: "Module load bioinfo-tools"
 
 # Preprocessing
 One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen.
