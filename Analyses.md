@@ -87,8 +87,6 @@ Since the RepeatMasker were used with hard masking (replacing letters in repetit
 module load augustus/20200915-ed0cb90
 The following command were run when standing in /home/ellens/Durian_fruit/Analyses/12_Structural_annotation to copy the configuration file to the personal directory.
 source $AUGUSTUS_CONFIG_COPY
-Also, the folder "species" were created in the augustus_config folder as below:
-home/ellens/Durian_fruit/Analyses/12_Structural_annotation/augustus_config/species
 
 ## Function Annotation
 
