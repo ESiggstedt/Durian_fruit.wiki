@@ -35,7 +35,7 @@ Illumina DNA:
 
 <img width="500" alt="Skärmavbild 2022-04-27 kl  14 58 13" src="https://user-images.githubusercontent.com/78079034/165523198-00661604-10cd-4d8d-a269-fa1b76f7daa6.png">
 
-![Skärmavbild 2022-05-10 kl  09 29 12](https://user-images.githubusercontent.com/78079034/167573278-78dbf39c-64cf-4c23-8e5b-377f34f5758a.png)
+<img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 12" src="https://user-images.githubusercontent.com/78079034/167573278-78dbf39c-64cf-4c23-8e5b-377f34f5758a.png">
 
 PacBio DNA:
 
