@@ -2,7 +2,6 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _methods you are using_
 * _the results you got_
 * _a short discussion about them_
-* _etc_
 
 # Preprocessing
 One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen.
