@@ -3,11 +3,13 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _the results you got_
 * _a short discussion about them_
 
+This command is included before all the analyses to load the bioinformatic tools to be able to load other modules: "Module load bioinfo-tools".
+
 # Preprocessing
 One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen.
 
 ## Quality Checks
-The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below.
+The software FastQC were run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below. For all the cases the module FastQC were loaded with the command "Module load FastQC".
 
 ### Quality Check - Illumina DNA reads
 /home/ellens/Durian_fruit/Data/Raw_data/illumina_data
@@ -89,8 +91,3 @@ source $AUGUSTUS_CONFIG_COPY
 ## Function Annotation
 
 ## Differential Expression Analysis
-
-# Loading modules
-Module load bioinfo-tools
-
-Module load FastQC
