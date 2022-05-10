@@ -31,19 +31,19 @@ rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_quali
 
 Also, the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting files were downloaded to the local computer in a similar way as for each quality control file.
 
-Illumina DNA:
+**Illumina DNA:**
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 12" src="https://user-images.githubusercontent.com/78079034/167573278-78dbf39c-64cf-4c23-8e5b-377f34f5758a.png">
 
-PacBio DNA:
+**PacBio DNA:**
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 49" src="https://user-images.githubusercontent.com/78079034/167573558-bfdda61b-2300-4d15-af33-96f64c1daba7.png">
 
-Illumina Transcriptome Untrimmed:
+**Illumina Transcriptome Untrimmed:**
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 52" src="https://user-images.githubusercontent.com/78079034/167573419-aad0108f-2bbb-4d7c-9c9b-601e4a8f5dd8.png">
 
-Illumina Transcriptome Trimmed:
+**Illumina Transcriptome Trimmed:**
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 25" src="https://user-images.githubusercontent.com/78079034/167573505-60e09b5c-00bc-4fe6-9320-ec46430a5a3f.png">
 
