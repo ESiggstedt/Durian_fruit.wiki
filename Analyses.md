@@ -47,7 +47,6 @@ Also, the script Collect_qualitycontrols.sh were run to collect the output from 
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 25" src="https://user-images.githubusercontent.com/78079034/167573505-60e09b5c-00bc-4fe6-9320-ec46430a5a3f.png">
 
-
 # PacBio DNA reads
 
 ## Genome Assembly - PacBio DNA reads
