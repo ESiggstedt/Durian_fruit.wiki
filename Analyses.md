@@ -89,5 +89,6 @@ source $AUGUSTUS_CONFIG_COPY
 Then chmod och and cp command were run. And lastly the braker command were run.
 
 ## Function Annotation
+Diamond blastp is default.
 
 ## Differential Expression Analysis
