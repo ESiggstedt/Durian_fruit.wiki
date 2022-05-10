@@ -35,6 +35,20 @@ Illumina DNA:
 
 <img width="500" alt="Skärmavbild 2022-04-27 kl  14 58 13" src="https://user-images.githubusercontent.com/78079034/165523198-00661604-10cd-4d8d-a269-fa1b76f7daa6.png">
 
+![Skärmavbild 2022-05-10 kl  09 29 12](https://user-images.githubusercontent.com/78079034/167573278-78dbf39c-64cf-4c23-8e5b-377f34f5758a.png)
+
+PacBio DNA:
+
+![Skärmavbild 2022-05-10 kl  09 30 49](https://user-images.githubusercontent.com/78079034/167573558-bfdda61b-2300-4d15-af33-96f64c1daba7.png)
+
+Illumina Transcriptome Untrimmed:
+
+![Skärmavbild 2022-05-10 kl  09 29 52](https://user-images.githubusercontent.com/78079034/167573419-aad0108f-2bbb-4d7c-9c9b-601e4a8f5dd8.png)
+
+Illumina Transcriptome Trimmed:
+
+![Skärmavbild 2022-05-10 kl  09 30 25](https://user-images.githubusercontent.com/78079034/167573505-60e09b5c-00bc-4fe6-9320-ec46430a5a3f.png)
+
 
 # PacBio DNA reads
 
