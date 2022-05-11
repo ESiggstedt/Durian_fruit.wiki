@@ -92,5 +92,6 @@ Then chmod command, for writing permission to the augustus config file, and cp c
 Diamond blastp is default which was used in the analysis with eggNOGmapper. The software were run with the script Functional_analysis.sh to do functional annotation.
 
 ## Differential Expression Analysis
-Htseq
+Htseq: sorta på position.
+
 Deseq2: heat map and PCA 
