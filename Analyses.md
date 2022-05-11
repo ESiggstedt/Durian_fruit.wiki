@@ -86,7 +86,7 @@ Since the RepeatMasker were used with hard masking (replacing letters in repetit
 
 All modules loaded, copy config folder, for that the following command were run when standing in /home/ellens/Durian_fruit/Analyses/12_Structural_annotation to copy the configuration file to the personal directory.
 source $AUGUSTUS_CONFIG_COPY
-Then chmod och and cp command were run, these can be seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch.
+Then chmod command, for writing permission to the augustus config file, and cp command, for copying the GeneMark key, were then run. These can be seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch.
 
 ## Function Annotation
 Diamond blastp is default which was used in the analysis with eggNOGmapper. The software were run with the script Functional_analysis.sh to do functional annotation.
