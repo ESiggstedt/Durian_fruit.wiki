@@ -79,16 +79,16 @@ The quality check of the trimmed Illumina transcriptome reads were performed whi
 The files were then downloaded to the local computer in the same way as for previous quality checks.
 
 ## Mapping - Transcriptome and DNA
-Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed. Then the script Convert_Mapped_DNA_transcriptome.sh were run to convert the generated sam files to bam format for further analysis.
+Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed. A flag was used in this to specify that the output format should be BAM file since that is what is needed for further analysis.
 
 ## Structural Annotation
 Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no parameter selected for this (which should have been done for soft masked data).
 
 All modules loaded, copy config folder, for that the following command were run when standing in /home/ellens/Durian_fruit/Analyses/12_Structural_annotation to copy the configuration file to the personal directory.
 source $AUGUSTUS_CONFIG_COPY
-Then chmod och and cp command were run. And lastly the braker command were run.
+Then chmod och and cp command were run, these can be seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch.
 
 ## Function Annotation
-Diamond blastp is default.
+Diamond blastp is default which was used in the analysis with eggNOGmapper. The software were run with the script Functional_analysis.sh to do functional annotation.
 
 ## Differential Expression Analysis
