@@ -72,7 +72,7 @@ _Figure 4. FastQC quality check result from Illumina transcriptome data trimmed.
 # PacBio DNA reads
 
 ## Genome Assembly - PacBio DNA reads
-The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh which can be found in the code tab in this repository. This script uses the software Canu to do the assembly.
+The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh. This script uses the software Canu to do the assembly. The genome size is specified to 24 m as a parameter.
 
 ## Mapping - PacBio and Illumina DNA reads
 By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead om sam format, sorted and indexed for further analysis. These lastly mentioned steps were done using the software samtools with the tools sort and index. These commands can also be seen in the script.
@@ -82,6 +82,8 @@ The software Pilon is used to correct the assembly. The script for doing this ca
 
 ## Assembly Evaluation - DNA
 By using the software Quast the corrected assembly is evaluated. The script for performing this is named Assembly_evaluation_DNA.sh and can be found in the code tab in this repository.
+
+<img width="250" alt="Skärmavbild 2022-05-12 kl  21 28 00" src="https://user-images.githubusercontent.com/78079034/168153321-d8d26ecc-3e23-4442-9f3d-382e56231699.png">
 
 ## Remove Repeats - DNA
 The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae (the familj of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh which can be found in the code tab here on the repository.
