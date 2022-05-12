@@ -93,9 +93,7 @@ Diamond blastp is default which was used in the analysis with eggNOGmapper. The 
 
 ## Differential Expression Analysis
 **HTSeq**
-The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to user HTSeq.
-
-sortera på position.
+The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted file.
 
 **DESeq2**
 
