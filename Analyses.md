@@ -8,7 +8,7 @@ This command is included before all the analyses to load the bioinformatic tools
 # Preprocessing
 One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen in this case.
 
-## Quality Checks
+## Quality Checks and Trimming
 The quality of the reads were checks. The software FastQC was run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below. For all the cases the module FastQC were loaded with the command "Module load FastQC".
 
 ### Quality Check - Illumina DNA reads
@@ -26,11 +26,21 @@ fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio SR
 
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome SRR6040095_scaffold_10*
 
+### Trimming - Illumina Transcriptome data
+The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads. The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters. The script can be found in the code tab in this repository.
+
+### Quality Check - Illumina Transcriptome data
+The quality check of the trimmed Illumina transcriptome reads were performed while standing in the folder were the resulting files were supposed be placed. The following command were used.
+
+06_qualitycontrol_trimmed_transcriptome]$ fastqc -t 2 -q -o . /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/*
+
 After that the resulting html files were downloaded to the local computer and opened in the web browser for visualisation. The files are downloaded with the following command in the terminal of the local computer as an example for one of the resulting files of the Illumina DNA quality check.
 
 rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/SRR6058604_scaffold_10.1P_fastqc.html .
 
 Also, the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting files were downloaded to the local computer in a similar way as for each quality control file.
+
+### Results from the Quality Checks
 
 **Illumina DNA:**
 
@@ -64,19 +74,6 @@ By using the software Quast the corrected assembly is evaluated. The script for 
 
 ## Remove Repeats - DNA
 The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae (the familj of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh which can be found in the code tab here on the repository.
-
-# Illumina Transcriptome reads
-The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads.
-
-## Trimming - Illumina Transcriptome data
-The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters. The script can be found in the code tab in this repository.
-
-## Quality Check - Illumina Transcriptome data
-The quality check of the trimmed Illumina transcriptome reads were performed while standing in the folder were the resulting files were supposed be placed. The following command were used.
-
-06_qualitycontrol_trimmed_transcriptome]$ fastqc -t 2 -q -o . /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/*
-
-The files were then downloaded to the local computer in the same way as for previous quality checks.
 
 ## Mapping - Transcriptome and DNA
 Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed. A flag was used in this to specify that the output format should be BAM file since that is what is needed for further analysis.
