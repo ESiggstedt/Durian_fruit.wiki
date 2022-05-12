@@ -3,13 +3,13 @@ _A section for each analysis you run (quality control, assembly, RNA mapping, et
 * _the results you got_
 * _a short discussion about them_
 
-This command is included before all the analyses to load the bioinformatic tools to be able to load other modules: "Module load bioinfo-tools"
+This command is included before all the analyses to load the bioinformatic tools to be able to load other modules: "Module load bioinfo-tools". All the scripts that are referred to in this page can be found in the code tab in this repository.
 
 # Preprocessing
 One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen in this case.
 
 ## Quality Checks and Trimming
-The quality of the reads were checks. The software FastQC was run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are species for each quality check below. For all the cases the module FastQC were loaded with the command "Module load FastQC".
+The quality of the reads were checked. The software FastQC was run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are specified for each quality check below. The module FastQC were loaded with the command "Module load FastQC" before.
 
 ### Quality Check - Illumina DNA reads
 /home/ellens/Durian_fruit/Data/Raw_data/illumina_data
@@ -27,36 +27,47 @@ fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio SR
 fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome SRR6040095_scaffold_10*
 
 ### Trimming - Illumina Transcriptome data
-The raw Illumina transcriptome reads are already quality checked as previously described when quality checking PacBio and Illumina DNA reads. The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters. The script can be found in the code tab in this repository.
+The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
 
 ### Quality Check - Illumina Transcriptome data
 The quality check of the trimmed Illumina transcriptome reads were performed while standing in the folder were the resulting files were supposed be placed. The following command were used.
 
 06_qualitycontrol_trimmed_transcriptome]$ fastqc -t 2 -q -o . /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/*
 
-After that the resulting html files were downloaded to the local computer and opened in the web browser for visualisation. The files are downloaded with the following command in the terminal of the local computer as an example for one of the resulting files of the Illumina DNA quality check.
+After these steps of quality checks and trimming the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting html files were downloaded to the local computer and opened in the web browser for inspection. The files are downloaded with the following command in the terminal of the local computer as an example for one of the resulting files of the Illumina DNA quality check.
 
 rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/SRR6058604_scaffold_10.1P_fastqc.html .
 
-Also, the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting files were downloaded to the local computer in a similar way as for each quality control file.
 
 ### Results from the Quality Checks
 
 **Illumina DNA:**
 
+In figure 1 we can see the mean quality score of Illumina DNA data. The figure shows that the quality (phred score) is high (in the green area) all the way through all positions which is good.
+
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 12" src="https://user-images.githubusercontent.com/78079034/167573278-78dbf39c-64cf-4c23-8e5b-377f34f5758a.png">
+
+_Figure 1. FastQC quality check result from Illumina DNA data._
 
 **PacBio DNA:**
 
+In figure 2 for PacBio DNA instead, the phred score is in the red area all the way through. This can bed to that PacBio has a higher error rate than Illumina. Which also is why we will later use Illumina to correct the assembly from the PacBio data. SKRIVA NGT MER??
+
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 49" src="https://user-images.githubusercontent.com/78079034/167573558-bfdda61b-2300-4d15-af33-96f64c1daba7.png">
 
-**Illumina Transcriptome Untrimmed:**
+_Figure 2. FastQC quality check result from PacBio DNA data._
+
+**Illumina Transcriptome**
+
+Comparing figure 3 and 4 of Illumina for the transcriptome we can see the two cases of untrimmed and trimmed reads. In the trimmed case there are four lines instead of two as for the untrimmed ones. This is due to that the trimming results in both paired and unpaired reads, forward and reverse for each. The two upper lines of the trimmed one are in a similar score as for the untrimmed ones. But the others are a bit lower, this cane due to FYLL I ………… It is expected that the quality will be about the same as the trimming removes adapters for example, which should not affect the score so much.
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 52" src="https://user-images.githubusercontent.com/78079034/167573419-aad0108f-2bbb-4d7c-9c9b-601e4a8f5dd8.png">
 
-**Illumina Transcriptome Trimmed:**
+_Figure 3. FastQC quality check result from Illumina transcriptome data untrimmed._
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 25" src="https://user-images.githubusercontent.com/78079034/167573505-60e09b5c-00bc-4fe6-9320-ec46430a5a3f.png">
+
+_Figure 4. FastQC quality check result from Illumina transcriptome data trimmed._
 
 # PacBio DNA reads
 
