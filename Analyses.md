@@ -75,15 +75,17 @@ _Figure 4. FastQC quality check result from Illumina transcriptome data trimmed.
 The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh. This script uses the software Canu to do the assembly. The genome size is specified to 24 m as a parameter.
 
 ## Mapping - PacBio and Illumina DNA reads
-By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead om sam format, sorted and indexed for further analysis. These lastly mentioned steps were done using the software samtools with the tools sort and index. These commands can also be seen in the script.
+By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The purpose with this is to use it to increase the quality as the Illumina reads can be used to correct misstakes in the assembly from the PacBio, which has a quite high error rate. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead of sam format for further analysis. These lastly mentioned steps were done using the software samtools with the tools sort and index. These commands can also be seen in the script.
 
 ## Correct Assembly - DNA
-The software Pilon is used to correct the assembly. The script for doing this can be found in the code tab in this repository and is named Correct_assembly_DNA.sh.
+The software Pilon is used to correct the assembly. The script for doing this can be found in the code tab in this repository and is named Correct_assembly_DNA.sh. The correction is performed by using the mapped PacBio and Illumina DNA reads along with the assembly.
 
 ## Assembly Evaluation - DNA
 By using the software Quast the corrected assembly is evaluated. The script for performing this is named Assembly_evaluation_DNA.sh and can be found in the code tab in this repository.
 
 <img width="250" alt="Skärmavbild 2022-05-12 kl  21 28 00" src="https://user-images.githubusercontent.com/78079034/168153321-d8d26ecc-3e23-4442-9f3d-382e56231699.png">
+
+_Figure 5. Result from the report of the assembly evaluation._
 
 ## Remove Repeats - DNA
 The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae (the familj of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh which can be found in the code tab here on the repository.
