@@ -33,3 +33,6 @@ Doing structural annotation by running braker.
 
 ### 11/5
 Doing functional annotation by running eggNOGmapper.
+
+### 12/5
+Sorting and indexing files from star. Running HTSeq to count reads mapping to genomic features.
