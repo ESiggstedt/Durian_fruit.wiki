@@ -94,14 +94,22 @@ The RepeatMasker software is used for removing repeated regions in the corrected
 Using the script Mapping_DNA_transcriptome.sh the software star were run to map the transcriptome (RNA) with the DNA were repeats have been removed. Firstly an index is created with the corrected assembly as input. Then star is run one time for each pair of forward and reverse transcriptome file, with a "&" sign after each command to specify that the runs should be performed in paralell to speed it up. A flag was used to specify that the output format should be unsorted BAM file since that is needed for further analysis. The flag readFilesCommand is also used for the input files which are zipped.
 
 ## Structural Annotation
-Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no parameter selected for this (which should have been done for soft masked data).
-
-All modules loaded, copy config folder, for that the following command were run when standing in /home/ellens/Durian_fruit/Analyses/12_Structural_annotation to copy the configuration file to the personal directory.
+Firstly all modules were loaded, which can be seen in the script Structural_annotation.sh. Then the augustus configuration file were copied to enable access to it, this were done with the following command when standing in this folder:
+/home/ellens/Durian_fruit/Analyses/12_Structural_annotation/
 source $AUGUSTUS_CONFIG_COPY
-Then chmod command, for writing permission to the augustus config file, and cp command, for copying the GeneMark key, were then run. These can be seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch.
+
+Then another command were used to get writing permission to the augustus configuration file. This can be seen below:
+chmod a+w -R /home/ellens/Durian_fruit/Analyses/12_Structural_annotation/augustus_config/species/
+
+To copy the GeneMark key this following command were used:
+cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key
+
+These commands can also seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch. Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no flag inserted for this (which should have been done for soft masked data). A flag used is --gff3 to get the output in gff3 format which is needed for the differential expression analysis with HTSeq. The species were also specified with a flag to be "Durio zibethinus". The output from this analysis is among others a file named augustus.hints.gff3.
+
+SKRIVA OM RESULTAT??
 
 ## Function Annotation
-Diamond blastp is default which was used in the analysis with eggNOGmapper. The software were run with the script Functional_analysis.sh to do functional annotation.
+To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. In this software several options are possible, for this analysis diamond blastp is used, which is also the default. WHY diamonds blastp???? In the command a flag is used to specify the type of sequence the input data is, this one is set to "genome".
 
 ## Differential Expression Analysis
 **HTSeq**
