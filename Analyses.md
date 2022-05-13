@@ -88,10 +88,10 @@ By using the software Quast the corrected assembly is evaluated. The script for 
 _Figure 5. Result from the report of the assembly evaluation._
 
 ## Remove Repeats - DNA
-The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae (the familj of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh which can be found in the code tab here on the repository.
+The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae with taxonomy number 3629 (the family of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh.
 
 ## Mapping - Transcriptome and DNA
-Using the script Mapping_DNA_transcriptome.sh in the code tab in this repository, the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed. A flag was used in this to specify that the output format should be BAM file since that is what is needed for further analysis.
+Using the script Mapping_DNA_transcriptome.sh the software star were run to map the transcriptome (RNA) with the DNA were repeats have been removed. Firstly an index is created with the corrected assembly as input. Then star is run one time for each pair of forward and reverse transcriptome file, with a "&" sign after each command to specify that the runs should be performed in paralell to speed it up. A flag was used to specify that the output format should be unsorted BAM file since that is needed for further analysis. The flag readFilesCommand is also used for the input files which are zipped.
 
 ## Structural Annotation
 Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no parameter selected for this (which should have been done for soft masked data).
