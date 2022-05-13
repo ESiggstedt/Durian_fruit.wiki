@@ -117,4 +117,7 @@ The software HTSeq were used to count the mapping reads to genomic features. To 
 
 **DESeq2**
 
+
+Titta i htseq filen vilken det är många av, ta numret där och sök i structural annotation, sen ta numret där och sök med grep "tig00000226_pilon" Functional_annotations.emapper.annotations i functional annotation. Kan visa i kolumner med -S flagga på less.
+
 heat map and PCA 
