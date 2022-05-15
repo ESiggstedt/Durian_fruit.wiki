@@ -38,4 +38,4 @@ Doing functional annotation by running eggNOGmapper.
 Sorting and indexing files from star. Running HTSeq to count reads mapping to genomic features.
 
 ### 13/5
-Running DESeq2.
+Using DESeq2 in RStudio.
