@@ -112,16 +112,22 @@ The result from this structural annotation is used for the differential expressi
 To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. The corrected assembly is used as input to eggNOGmapper. In this software several options are possible, for this analysis diamond blastp is used, which is also the default. WHY DIAMOND BLASTP???? In the command a flag is used to specify the type of sequence the input data is, this one is set to "genome".
 
 ## Differential Expression Analysis
-**HTSeq**
+### HTSeq
+
 The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted files as input. Flags are used to specify that the mapped files are sorted by position, which one is the ID attribute as well as that the input format is in BAM. The output are one file for each mapped file that specify the counting. These are downloaded to the local computer with Rsync to be used in R with the package DESeq2.
 
-**DESeq2**
+### DESeq2
+
 DESeq2 is a package used in R with RStudio. The code for this can be found in the file XXXXXXXXX. Using DESeq2 a heat map and a PCA are performed with the read counting as input, the results can be seen below.
 
 **Heat map**
 
+![Skärmavbild 2022-05-15 kl  11 10 58](https://user-images.githubusercontent.com/78079034/168465565-700eb380-1a4f-4b49-8928-8d148d70cf59.png)
+
 
 **PCA**
+
+![Skärmavbild 2022-05-15 kl  11 10 33](https://user-images.githubusercontent.com/78079034/168465542-28b9c982-fd16-4a35-91a2-36777b20c88f.png)
 
 
 Titta i htseq filen vilken det är många av, ta numret där och sök i structural annotation, sen ta numret där och sök med grep "tig00000226_pilon" Functional_annotations.emapper.annotations i functional annotation. Kan visa i kolumner med -S flagga på less.
