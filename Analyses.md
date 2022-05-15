@@ -118,7 +118,7 @@ The software HTSeq were used to count the mapping reads to genomic features. To 
 
 ### DESeq2
 
-DESeq2 is a package used in R with RStudio. The code for this can be found in the file XXXXXXXXX. Using DESeq2 a heat map and a PCA are performed with the read counting as input, the results can be seen below.
+DESeq2 is a package used in R with RStudio. The code for this can be found in the file DeSeq2.R. Using DESeq2 a heat map and a PCA are performed with the read counting as input, the results can be seen below.
 
 **Heat map**
 
@@ -127,5 +127,7 @@ DESeq2 is a package used in R with RStudio. The code for this can be found in th
 **PCA**
 
 <img width="350" alt="Skärmavbild 2022-05-15 kl  11 10 33" src="https://user-images.githubusercontent.com/78079034/168465542-28b9c982-fd16-4a35-91a2-36777b20c88f.png">
+
+
 
 Titta i htseq filen vilken det är många av, ta numret där och sök i structural annotation, sen ta numret där och sök med grep "tig00000226_pilon" Functional_annotations.emapper.annotations i functional annotation. Kan visa i kolumner med -S flagga på less.
