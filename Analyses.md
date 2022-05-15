@@ -104,16 +104,16 @@ chmod a+w -R /home/ellens/Durian_fruit/Analyses/12_Structural_annotation/augustu
 To copy the GeneMark key this following command were used:
 cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key
 
-These commands can also seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch. Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no flag inserted for this (which should have been done for soft masked data). A flag used is --gff3 to get the output in gff3 format which is needed for the differential expression analysis with HTSeq. The species were also specified with a flag to be "Durio zibethinus". The output from this analysis is among others a file named augustus.hints.gff3.
+These commands can also seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch. Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no flag inserted for this (which should have been done for soft masked data). A flag used is --gff3 to get the output in gff3 format which is needed for the differential expression analysis with HTSeq. The species were also specified with a flag to be "Durio zibethinus". As input to braker the corrected assembly and the ten mapped DNA/transcriptome files were used. The output from this analysis is among others a file named augustus.hints.gff3.
 
-SKRIVA OM RESULTAT??
+The result from this structural annotation is used for the differential expression in the software HTSeq.
 
 ## Function Annotation
-To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. In this software several options are possible, for this analysis diamond blastp is used, which is also the default. WHY diamonds blastp???? In the command a flag is used to specify the type of sequence the input data is, this one is set to "genome".
+To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. The corrected assembly is used as input to eggNOGmapper. In this software several options are possible, for this analysis diamond blastp is used, which is also the default. WHY DIAMOND BLASTP???? In the command a flag is used to specify the type of sequence the input data is, this one is set to "genome".
 
 ## Differential Expression Analysis
 **HTSeq**
-The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted file.
+The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted files as input. Flags are used to specify that the mapped files are sorted by position, which one is the ID attribute as well as that the input format is in BAM. The output are one file for each mapped file that specify the counting. These are downloaded to the local computer with Rsync to be used in R with the package DESeq2.
 
 **DESeq2**
 
