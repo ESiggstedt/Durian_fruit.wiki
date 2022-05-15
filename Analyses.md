@@ -116,8 +116,12 @@ To do a functional annotation the software eggNOGmapper were used, which were ru
 The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted files as input. Flags are used to specify that the mapped files are sorted by position, which one is the ID attribute as well as that the input format is in BAM. The output are one file for each mapped file that specify the counting. These are downloaded to the local computer with Rsync to be used in R with the package DESeq2.
 
 **DESeq2**
+DESeq2 is a package used in R with RStudio. The code for this can be found in the file XXXXXXXXX. Using DESeq2 a heat map and a PCA are performed with the read counting as input, the results can be seen below.
+
+**Heat map**
+
+
+**PCA**
 
 
 Titta i htseq filen vilken det är många av, ta numret där och sök i structural annotation, sen ta numret där och sök med grep "tig00000226_pilon" Functional_annotations.emapper.annotations i functional annotation. Kan visa i kolumner med -S flagga på less.
-
-heat map and PCA 
