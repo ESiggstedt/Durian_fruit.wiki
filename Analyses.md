@@ -122,7 +122,7 @@ DESeq2 is a package used in R with RStudio. The code for this can be found in th
 
 **Heat map**
 
-<img width="700" alt="Skärmavbild 2022-05-15 kl  11 45 26" src="https://user-images.githubusercontent.com/78079034/168466693-9b7c0861-c7b8-41a7-8be6-e32bc1f42923.png">
+<img width="700" alt="Skärmavbild 2022-05-15 kl  11 47 09" src="https://user-images.githubusercontent.com/78079034/168466755-70e7c9f2-42f3-42a9-8d49-5e99dd86dc52.png">
 
 **PCA**
 
