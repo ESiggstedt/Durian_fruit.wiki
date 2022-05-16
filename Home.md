@@ -52,5 +52,7 @@ _Functional_analysis.sh_
 
 ## HTSeq
 _Sort_BAM_files.sh_
+_Read_counting.sh_
 
 ## DeSeq2
+_DeSeq2_
