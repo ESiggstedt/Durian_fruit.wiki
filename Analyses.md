@@ -1,25 +1,27 @@
-This command is included before all the analyses to load the bioinformatic tools to be able to load other modules: "Module load bioinfo-tools". All the scripts that are referred to in this page can be found in the code tab in this repository.
+This command is used before all the analyses to load the bioinformatic tools to be able to load other modules, but it is already included in the scripts:
+```Module load bioinfo-tools```.
+All the scripts referred to in this page can be found in the code tab in this repository.
 
 # Preprocessing
-One scaffold is chosen to use during the project, the scaffold labeled with "10" is chosen in this case.
+One scaffold is chosen to use during the project, which is the scaffold labeled with "10" in this case.
 
 ## Quality Checks and Trimming
-The quality of the reads were checked. The software FastQC was run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are specified for each quality check below. The module FastQC were loaded with the command "Module load FastQC" before.
+The quality of the reads were checked. The software FastQC was run when standing in the folder with the reads that will be quality checked. The command and the folder were one stands when running the command are specified for each quality check below. The module FastQC were loaded with the command ```Module load FastQC``` before.
 
 ### Quality Check - Illumina DNA reads
 /home/ellens/Durian_fruit/Data/Raw_data/illumina_data
 
-fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina SRR6058604_scaffold_10*
+```fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina SRR6058604_scaffold_10*```
 
 ### Quality Check - PacBio DNA data
 /home/ellens/Durian_fruit/Data/Raw_data/pacbio_data
 
-fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio SRR6037732_scaffold_10.fq.gz
+```fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/02_qualitycontrol_pacbio SRR6037732_scaffold_10.fq.gz```
 
 ### Quality Check - Illumina Transcriptome data
 /home/ellens/Durian_fruit/Data/Raw_data/transcriptome/untrimmed
 
-fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome SRR6040095_scaffold_10*
+```fastqc -t 2 -q -o /home/ellens/Durian_fruit/Analyses/03_qualitycontrol_transcriptome SRR6040095_scaffold_10*```
 
 ### Trimming - Illumina Transcriptome data
 The trimming on Illumina reads of transcriptome data were performed with the script Trimming_Transcriptome.sh which uses the software Trimmomatic with default parameters.
@@ -27,18 +29,20 @@ The trimming on Illumina reads of transcriptome data were performed with the scr
 ### Quality Check - Illumina Transcriptome data
 The quality check of the trimmed Illumina transcriptome reads were performed while standing in the folder were the resulting files were supposed be placed. The following command were used.
 
-06_qualitycontrol_trimmed_transcriptome]$ fastqc -t 2 -q -o . /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/*
+```fastqc -t 2 -q -o . /home/ellens/Durian_fruit/Analyses/05_Trimmed_Transcriptome/*```
 
-After these steps of quality checks and trimming the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get an overview of the results. These were performed with the software MultiQC, and the resulting html files were downloaded to the local computer and opened in the web browser for inspection. The files are downloaded with the following command in the terminal of the local computer as an example for one of the resulting files of the Illumina DNA quality check.
+After these steps of quality checks and trimming, the script Collect_qualitycontrols.sh were run to collect the output from the quality controls for each reads to get a better overview of the results. This was achived with the software MultiQC, and the resulting html files were downloaded to the local computer and opened in the web browser for inspection.
 
-rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/SRR6058604_scaffold_10.1P_fastqc.html .
+The resulting files were downloaded with the following command, as an example for one file, in the terminal of the local computer.
+
+```rsync -P ellens@rackham.uppmax.uu.se:/home/ellens/Durian_fruit/Analyses/01_qualitycontrol_illumina/MultiQC_illumina.html.gz .```
 
 
 ### Results from the Quality Checks
 
 **Illumina DNA:**
 
-In figure 1 we can see the mean quality score of Illumina DNA data. The figure shows that the quality (phred score) is high (in the green area) all the way through all positions which is good.
+In figure 1 we can see the mean quality score of the Illumina DNA data. The figure shows that the quality (phred score) is high (in the green area) all the way through all positions which is good.
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 12" src="https://user-images.githubusercontent.com/78079034/167573278-78dbf39c-64cf-4c23-8e5b-377f34f5758a.png">
 
@@ -46,7 +50,7 @@ _Figure 1. FastQC quality check result from Illumina DNA data._
 
 **PacBio DNA:**
 
-In figure 2 for PacBio DNA instead, the phred score is in the red area all the way through. This can bed to that PacBio has a higher error rate than Illumina. Which also is why we will later use Illumina to correct the assembly from the PacBio data. SKRIVA NGT MER??
+In figure 2 for PacBio DNA instead, the phred score is in the red area all the way through. This can be due to that PacBio has a higher error rate than Illumina. Which also is why we will later use Illumina to correct the assembly from the PacBio data.
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 49" src="https://user-images.githubusercontent.com/78079034/167573558-bfdda61b-2300-4d15-af33-96f64c1daba7.png">
 
@@ -63,6 +67,17 @@ _Figure 3. FastQC quality check result from Illumina transcriptome data untrimme
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 30 25" src="https://user-images.githubusercontent.com/78079034/167573505-60e09b5c-00bc-4fe6-9320-ec46430a5a3f.png">
 
 _Figure 4. FastQC quality check result from Illumina transcriptome data trimmed._
+
+In figure 5 the per sequence GC content for all samples can be seen. 
+<img width="900" alt="Skärmavbild 2022-05-16 kl  21 13 09" src="https://user-images.githubusercontent.com/78079034/168665417-bb701fb8-a05d-4145-83d5-92c376c4d0bf.png">
+
+_Figure 5. Per sequence GC content from FastQC quality check result from all the analysed samples._
+
+All the quality checks show a quite clear peak to the right in the figure, which is a somewhat expected good result. These can be seen below:
+
+<img width="900" alt="Skärmavbild 2022-05-16 kl  21 06 28" src="https://user-images.githubusercontent.com/78079034/168664395-40b28d41-2997-4431-a9a1-1eddfe69d28e.png">
+
+_Figure 6. Per sequence quality score from FastQC quality check result from all the analysed samples._
 
 # PacBio DNA reads
 
