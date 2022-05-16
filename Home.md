@@ -8,7 +8,9 @@ These analyses investigate what genes are differently expressed in different tis
 ## FastQC
 FastQC is used to check the quality of all the sequencing reads from a selected scaffold that are used for the analysis. It's also used after the trimming which can be seen below. The command for doing this is:
 
-```fastqc -t 2 -q -o PATH_TO_OUTPUT_FOLDER/OUTPUT_FILE_NAME```
+```Loading modules:
+module load bioinfo-tools FastQC
+fastqc -t 2 -q -o PATH_TO_OUTPUT_FOLDER/OUTPUT_FILE_NAME```
 
 when standing in the folder where the reads are. 
 
@@ -46,13 +48,36 @@ Star is used one time for each of the transcriptome reads to map them to the dat
 
 ## Braker
 _Structural_annotation.sh_
+Braker is used to do a structural annotation. A flag is used to specify which species the analysis is performed for. The result from RepeatMasker and Star were used.
+The following commands were run before the script were run.
+```
+module load bioinfo-tools
+module load braker/2.1.1_Perl5.24.1
+module load augustus/3.2.3_Perl5.24.1
+module load bamtools/2.5.1
+module load blast/2.9.0+
+module load GenomeThreader/1.7.0
+module load samtools/1.8
+module load GeneMark/4.33-es_Perl5.24.1
+
+When standing in the folder STRUCTURAL_ANNOTATON_OUTPUT this command were run:
+source $AUGUSTUS_CONFIG_COPY
+chmod a+w -R /home/.../STRUCTURAL_ANNOTATON_OUTPUT/augustus_config/species/
+cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key
+```
 
 ## EggNOGmapper
 _Functional_analysis.sh_
+EggNOGmapper is used to do a functional annotation. The result from RepeatMasker is used as input.
 
 ## HTSeq
 _Sort_BAM_files.sh_
 _Read_counting.sh_
+First the resulting BAM files from star is sorted with the script Sort_BAM_files.sh. Then HTSeq is run with the script Read_counting.sh to, for each file from star, count the number of mapped reads to genomic features.
 
 ## DeSeq2
 _DeSeq2_
+DeSeq2 is used to do a differential expression analysis by creating a heat map and a PCA. DeSeq2 is a package which can be dowloaded in RStudio with this command:
+```if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("DESeq2")```
