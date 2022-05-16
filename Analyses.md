@@ -94,40 +94,45 @@ The software Pilon is used to correct the assembly with the purpose previously d
 ## Assembly Evaluation - DNA
 By using the software Quast the corrected assembly were evaluated. The script for performing this is named Assembly_evaluation_DNA.sh.
 
-
-<img width="250" alt="Skärmavbild 2022-05-16 kl  21 32 42" src="https://user-images.githubusercontent.com/78079034/168668328-174c713c-9471-41dc-9868-132dd4f7a6d8.png">
+<img width="300" alt="Skärmavbild 2022-05-16 kl  21 32 42" src="https://user-images.githubusercontent.com/78079034/168668328-174c713c-9471-41dc-9868-132dd4f7a6d8.png">
 
 _Figure 7. Statistics from the report of the assembly evaluation._
 
+In figure 7 the statistics from the report can be seen.
+- jämför med artikel
+- färre contigs bättre
+- largest contig, visar att man kan sätta ihop ngt stort, dock ej säkert rätt
+- total length ide om hur stort det ska va?
+- genomes of närbesläktade arter
 
 ## Remove Repeats - DNA
-The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae with taxonomy number 3629 (the family of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh.
+The RepeatMasker software were used for removing repeated regions in the corrected assembly. The parameters used were default except for the species, which were selected to be Malvaceae with taxonomy number 3629 (the family of Durian fruit) which was found on NCBI taxonomy browser. The software were run with the script Remove_repeats_DNA.sh.
 
 ## Mapping - Transcriptome and DNA
-Using the script Mapping_DNA_transcriptome.sh the software star were run to map the transcriptome (RNA) with the DNA were repeats have been removed. Firstly an index is created with the corrected assembly as input. Then star is run one time for each pair of forward and reverse transcriptome file, with a "&" sign after each command to specify that the runs should be performed in paralell to speed it up. A flag was used to specify that the output format should be unsorted BAM file since that is needed for further analysis. The flag readFilesCommand is also used for the input files which are zipped.
+Using the script Mapping_DNA_transcriptome.sh the software star were run to map the transcriptome (RNA) with the DNA were repeats had been removed. Firstly, an index were created with the corrected assembly as input. Then star were run one time for each pair of forward and reverse transcriptome file, with an "&" sign after each command to specify that the runs should be performed in parallel to speed it up. A flag was used to specify that the output format should be unsorted BAM file since that was needed for further analysis. The flag readFilesCommand was also used as the input files are zipped.
 
 ## Structural Annotation
-Firstly all modules were loaded, which can be seen in the script Structural_annotation.sh. Then the augustus configuration file were copied to enable access to it, this were done with the following command when standing in this folder:
+Firstly all required modules were loaded. Then the augustus configuration file were copied to enable access to it, this were done with the following command when standing in this folder:
 /home/ellens/Durian_fruit/Analyses/12_Structural_annotation/
-source $AUGUSTUS_CONFIG_COPY
+```source $AUGUSTUS_CONFIG_COPY```
 
 Then another command were used to get writing permission to the augustus configuration file. This can be seen below:
-chmod a+w -R /home/ellens/Durian_fruit/Analyses/12_Structural_annotation/augustus_config/species/
+```chmod a+w -R /home/ellens/Durian_fruit/Analyses/12_Structural_annotation/augustus_config/species/```
 
 To copy the GeneMark key this following command were used:
-cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key
+```cp -vf /sw/bioinfo/GeneMark/4.33-es/snowy/gm_key $HOME/.gm_key```
 
-These commands can also seen out commented in the script with the braker command in the file Structural_annotation.sh. The braker command were run with sbatch. Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there is no flag inserted for this (which should have been done for soft masked data). A flag used is --gff3 to get the output in gff3 format which is needed for the differential expression analysis with HTSeq. The species were also specified with a flag to be "Durio zibethinus". As input to braker the corrected assembly and the ten mapped DNA/transcriptome files were used. The output from this analysis is among others a file named augustus.hints.gff3.
+These commands can also be seen out commented in the script with the braker command in the file Structural_annotation.sh. Since the RepeatMasker were used with hard masking (replacing letters in repetitive regions with N), there were no flag inserted for this (which should have been done for soft masked data). A flag used were --gff3 to get the output in gff3 format which were needed for the differential expression analysis with HTSeq. The specie were also specified with a flag as "Durio zibethinus". As input to braker the corrected assembly and the ten mapped DNA/transcriptome files were used. The output from this analysis were among others a file named augustus.hints.gff3.
 
-The result from this structural annotation is used for the differential expression in the software HTSeq.
+The result from this structural annotation were used for the differential expression in the software HTSeq.
 
 ## Function Annotation
-To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. The corrected assembly is used as input to eggNOGmapper. In this software several options are possible, for this analysis diamond blastp is used, which is also the default. WHY DIAMOND BLASTP???? In the command a flag is used to specify the type of sequence the input data is, this one is set to "genome".
+To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. The corrected assembly were used as input to eggNOGmapper. In this software several options are possible, for this analysis diamond blastp were used, which is also the default. WHY DIAMOND BLASTP???? In the command a flag was used to specify the type of sequence the input data is, this one was set to "genome". The result from the functional analysis were used to see a suggested function for an interesting gene, more about that further in the analysis description. 
 
 ## Differential Expression Analysis
 ### HTSeq
 
-The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this was performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted files as input. Flags are used to specify that the mapped files are sorted by position, which one is the ID attribute as well as that the input format is in BAM. The output are one file for each mapped file that specify the counting. These are downloaded to the local computer with Rsync to be used in R with the package DESeq2.
+The software HTSeq were used to count the mapping reads to genomic features. To use this, the bam files from the mapping of DNA and transcriptome were sorted, this were performed with the script Sort_BAM_files.sh. After that the script Read_counting.sh were run to use HTSeq were the agusutus.hints.gff file were used along with each of the sorted files as input. Flags are used to specify that the mapped files are sorted by position, which one is the ID attribute as well as that the input format is in BAM. The output are one file for each mapped file that specify the counting. These are downloaded to the local computer with Rsync to be used in R with the package DESeq2.
 
 ### DESeq2
 
