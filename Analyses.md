@@ -68,12 +68,13 @@ _Figure 3. FastQC quality check result from Illumina transcriptome data untrimme
 
 _Figure 4. FastQC quality check result from Illumina transcriptome data trimmed._
 
-In figure 5 the per sequence GC content for all samples can be seen. 
+In figure 5 the per sequence GC content for all samples can be seen. In the plot for Illumina DNA there is roughly only one peak, which is good. While instead looking at the transcriptome plots the double peaks indicates that there can be contamination in the sample. There is a tendency to double peaks in the PacBio DNA also. What also can be notised for the transcriptomes is that the GC content is higher than the others. A high GC content can cause a less good assembly if that would have been done on these reads, also the duplication levels are higher for the transcripts which also can be problematic. 
+
 <img width="900" alt="Skärmavbild 2022-05-16 kl  21 13 09" src="https://user-images.githubusercontent.com/78079034/168665417-bb701fb8-a05d-4145-83d5-92c376c4d0bf.png">
 
 _Figure 5. Per sequence GC content from FastQC quality check result from all the analysed samples._
 
-All the quality checks show a quite clear peak to the right in the figure, which is a somewhat expected good result. These can be seen below:
+All the per sequence quality score in figure 6 show a quite clear peak to the right in the figure, which is a somewhat expected good result.
 
 <img width="900" alt="Skärmavbild 2022-05-16 kl  21 06 28" src="https://user-images.githubusercontent.com/78079034/168664395-40b28d41-2997-4431-a9a1-1eddfe69d28e.png">
 
@@ -82,20 +83,22 @@ _Figure 6. Per sequence quality score from FastQC quality check result from all 
 # PacBio DNA reads
 
 ## Genome Assembly - PacBio DNA reads
-The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh. This script uses the software Canu to do the assembly. The genome size is specified to 24 m as a parameter.
+The Genome Assembly of the scaffold with PacBio DNA reads were run with the bash script named Genome_assembly_PacBio.sh. This script uses the software Canu to do the assembly, were the genome size were specified to 24 m as a parameter.
 
 ## Mapping - PacBio and Illumina DNA reads
-By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The purpose with this is to use it to increase the quality as the Illumina reads can be used to correct misstakes in the assembly from the PacBio, which has a quite high error rate. The script used for this is called Mapping_Illumina_PacBio.sh and can be found in the code tab in this repository. In there the resulting files are also converted to bam format instead of sam format for further analysis. These lastly mentioned steps were done using the software samtools with the tools sort and index. These commands can also be seen in the script.
+By creating an index with the resulting file from the assembly, the mapping were performed with the software BWA to map the assembled PacBio DNA reads with the Illumina DNA reads. The purpose with this was to in the next step use the Illumina reads to increase the quality of the assembly by correcting misstakes as PacBio has a quite high error rate. The script used is called Mapping_Illumina_PacBio.sh. The resulting files were also converted to bam format instead of sam format for further analysis. These lastly mentioned steps were done using the software samtools with the tools sort and index. These commands can also be seen in the script.
 
 ## Correct Assembly - DNA
-The software Pilon is used to correct the assembly. The script for doing this can be found in the code tab in this repository and is named Correct_assembly_DNA.sh. The correction is performed by using the mapped PacBio and Illumina DNA reads along with the assembly.
+The software Pilon is used to correct the assembly with the purpose previously described. The script for doing this is named Correct_assembly_DNA.sh. The correction is performed by using the mapped PacBio and Illumina DNA reads along with the assembly.
 
 ## Assembly Evaluation - DNA
-By using the software Quast the corrected assembly is evaluated. The script for performing this is named Assembly_evaluation_DNA.sh and can be found in the code tab in this repository.
+By using the software Quast the corrected assembly were evaluated. The script for performing this is named Assembly_evaluation_DNA.sh.
 
-<img width="250" alt="Skärmavbild 2022-05-12 kl  21 28 00" src="https://user-images.githubusercontent.com/78079034/168153321-d8d26ecc-3e23-4442-9f3d-382e56231699.png">
 
-_Figure 5. Result from the report of the assembly evaluation._
+<img width="250" alt="Skärmavbild 2022-05-16 kl  21 32 42" src="https://user-images.githubusercontent.com/78079034/168668328-174c713c-9471-41dc-9868-132dd4f7a6d8.png">
+
+_Figure 7. Statistics from the report of the assembly evaluation._
+
 
 ## Remove Repeats - DNA
 The RepeatMasker software is used for removing repeated regions in the corrected assembly. The parameters used is default except for the species which is selected to be Malvaceae with taxonomy number 3629 (the family of Durian fruit) which was found on NCBI taxonomy browser. The software is run with the script Remove_repeats_DNA.sh.
@@ -134,8 +137,12 @@ DESeq2 is a package used in R with RStudio. The code for this can be found in th
 
 <img width="900" alt="Skärmavbild 2022-05-16 kl  14 00 57" src="https://user-images.githubusercontent.com/78079034/168588173-7782aa37-ba61-4d57-bad1-aadf974bde2d.png">
 
+_Figure 8. ._
+
 **PCA**
 
 <img width="700" alt="Skärmavbild 2022-05-16 kl  13 58 30" src="https://user-images.githubusercontent.com/78079034/168587795-29f091c2-058e-4947-8126-d7eb1e715be8.png">
+
+_Figure 9. ._
 
 Titta i htseq filen vilken det är många av, ta numret där och sök i structural annotation, sen ta numret där och sök med grep "tig00000226_pilon" Functional_annotations.emapper.annotations i functional annotation. Kan visa i kolumner med -S flagga på less.
