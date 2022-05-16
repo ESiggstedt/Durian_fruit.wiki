@@ -2,3 +2,4 @@ This is the wiki of a genome analysis of the Durian fruit! It is inspired by the
 
 
 README
+These analyses investigate what genes are differently expressed in different tissues of the Durian zibethinus Musang King fruit.
