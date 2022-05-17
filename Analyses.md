@@ -58,7 +58,7 @@ _Figure 2. FastQC quality check result from PacBio DNA data._
 
 **Illumina Transcriptome**
 
-Comparing figure 3 and 4 of Illumina for the transcriptome we can see the two cases of untrimmed and trimmed reads. In the trimmed case there are four lines instead of two as for the untrimmed ones. This is due to that the trimming results in both paired and unpaired reads, forward and reverse for each. The two upper lines of the trimmed one are in a similar score as for the untrimmed ones. But the others are a bit lower, this cane due to FYLL I ………… It is expected that the quality will be about the same as the trimming removes adapters for example, which should not affect the score so much.
+Comparing figure 3 and 4 of Illumina for the transcriptome we can see the two cases of untrimmed and trimmed reads. In the trimmed case there are four lines instead of two as for the untrimmed ones. This is due to that the trimming results in both paired and unpaired reads, forward and reverse for each. The two upper lines of the trimmed one are in a similar score as for the untrimmed ones. But the others are of a bit lower quality. It is expected that the quality will be about the same as the trimming removes adapters for example, which should not affect the score so much.
 
 <img width="500" alt="Skärmavbild 2022-05-10 kl  09 29 52" src="https://user-images.githubusercontent.com/78079034/167573419-aad0108f-2bbb-4d7c-9c9b-601e4a8f5dd8.png">
 
