@@ -145,15 +145,15 @@ DESeq2 is a package used in R with RStudio. The code for this can be found in th
 
 _Figure 9. Heat map from the read counting, showing the 15 genes with most variance._
 
-In figure 9 the heat map can be seen. On the y-axis there are the 15 genes with the most variance. Each of these are picked out and searched for in the augustus.hints.gff3 file which were produced from the structural annotation analysis step. There another name in the format "tig00000XXX_pilon" is noted which in its turn is searched for in the functional annotation output file Functional_annotations.emapper.gff. If a hit was found with the correct start position the annotated function of this hit were noted. This resulted in two hits of the 15 checked genes. These can be seen below in table 1.
-
-<img width="700" alt="Skärmavbild 2022-05-17 kl  14 29 37" src="https://user-images.githubusercontent.com/78079034/168810999-12107de9-ee0b-45a2-9f17-34e6ecf40065.png">
+<img width="700" alt="Skärmavbild 2022-05-17 kl  14 29 37" src="https://user-images.githubusercontent.com/78079034/168810999-12107de9-ee0b-45a2-9f17-34e6ecf40065.png">
 
 _Table 1. Table with the genes of interest and their annotated function._
 
+In figure 9 the heat map can be seen. On the y-axis there are the 15 genes with the most variance. Each of these are picked out and searched for in the augustus.hints.gff3 file which were produced from the structural annotation analysis step. There another name in the format "tig00000XXX_pilon" is noted which in its turn is searched for in the functional annotation output file Functional_annotations.emapper.gff. If a hit was found with the correct start position the annotated function of this hit were noted. This resulted in two hits of the 15 checked genes. These can be seen below in table 1. The gene g1502 were red in the heat map for the three specified samples, but only light red which means that there is not as much variance in expression of that gene compared to if it would have been dark red. The color scale between red and blue is indications of how much the gene expression varies. The second gene in table 1 is g653 which is dark red for one of the samples from aril in the Monthong. This means that the variation of expression is larger between the samples for this gene.
+
 **PCA**
 
-<img width="700" alt="Skärmavbild 2022-05-16 kl  13 58 30" src="https://user-images.githubusercontent.com/78079034/168587795-29f091c2-058e-4947-8126-d7eb1e715be8.png">
+<img width="800" alt="Skärmavbild 2022-05-16 kl  13 58 30" src="https://user-images.githubusercontent.com/78079034/168587795-29f091c2-058e-4947-8126-d7eb1e715be8.png">
 
 _Figure 10. PCA from the read counting._
 
