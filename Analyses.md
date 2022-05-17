@@ -98,18 +98,13 @@ By using the software Quast the corrected assembly were evaluated. The script fo
 
 _Figure 7. Statistics from the report of the assembly evaluation._
 
-In figure 7 the statistics from the report of the assembly evaluation can be seen. These values can be compared to the values in the article as a part of evaluating how good this assembly is. N50 of the contigs in this case is approximately 0.28 Mb which is about half of the corresponding value in the article which is 0.5 Mb. This comparison indicates that the assembly in this analysis is not so good compared to the one in the article as a high N50 value is good. In the article the genome size is estimated to be about 800 Mb, and the length of the assembly is 715 Mb. In this analysis though the length of the assembly is estimated to only approximately 28 Mb which is quite a lot less than in the article. Assuming that the article is somewhat close to the actual size of the genome, the assembly from this analysis is way to small and therefore not so good.
-
-Also the number of contigs can be inspected, which preferably should be as few as possible. In this analysis they were 610, compared to the article were they were around 3700. But since the length of the assembly is quite small in comparison to in the article, this might not say so much as fewer contigs are not good if they are not enough to cover up for the whole genome.
+In figure 7 the statistics from the report of the assembly evaluation can be seen. These values can be compared to values from a reference genome of the same scaffold used here (scaffold 10). A high N50 value is good, as well as the number of contigs preferably should be as few as possible. The genome size of the assembly should also be as close as possible to the actual genome size, which in the article is estimated to be 800 Mb, but since we are only analysing one scaffold that comparison it not applicable for this analysis.
 
 <img width="400" alt="Skärmavbild 2022-05-17 kl  13 43 11" src="https://user-images.githubusercontent.com/78079034/168803178-96c07c84-b81d-4f14-b92f-5c8a8f6c4f37.png">
 
 _Figure 8. Plot of GC content from the assembly evaluation._
 
 In figure 8 the GC content can be seen from the assembly evaluation. In the figure there is only one peak, which is somewhat a normal distribution, which is an indication that there are no contamination and that is looks good.
-
-- largest contig, visar att man kan sätta ihop ngt stort, dock ej säkert rätt ÄR LARGEST SCAFFOLD SAMMA SAK SOM LARGEST CONTIG??
-- genomes of närbesläktade arter
 
 ## Remove Repeats - DNA
 The RepeatMasker software were used for removing repeated regions in the corrected assembly. The parameters used were default except for the species, which were selected to be Malvaceae with taxonomy number 3629 (the family of Durian fruit) which was found on NCBI taxonomy browser. The software were run with the script Remove_repeats_DNA.sh.
