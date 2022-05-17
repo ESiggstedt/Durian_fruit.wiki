@@ -98,11 +98,11 @@ By using the software Quast the corrected assembly were evaluated. The script fo
 
 _Figure 7. Statistics from the report of the assembly evaluation._
 
-In figure 7 the statistics from the report can be seen.
-- jämför med artikel
-- färre contigs bättre
-- largest contig, visar att man kan sätta ihop ngt stort, dock ej säkert rätt
-- total length ide om hur stort det ska va?
+In figure 7 the statistics from the report of the assembly evaluation can be seen. These values can be compared to the values in the article as a part of evaluating how good this assembly is. N50 of the contigs in this case is approximately 0.28 Mb which is about half of the corresponding value in the article which is 0.5 Mb. This comparison indicates that the assembly in this analysis is not so good compared to the one in the article as a high N50 value is good. In the article the genome size is estimated to be about 800 Mb, and the length of the assembly is 715 Mb. In this analysis though the length of the assembly is estimated to only approximately 28 Mb which is quite a lot less than in the article. Assuming that the article is somewhat close to the actual size of the genome, the assembly from this analysis is way to small and therefore not so good.
+
+Also the number of contigs can be inspected, which preferably should be as few as possible. In this analysis they were 610, compared to the article were they were around 3700. But since the length of the assembly is quite small in comparison to in the article, this might not say so much as fewer contigs are not good if they are not enough to cover up for the whole genome.
+
+- largest contig, visar att man kan sätta ihop ngt stort, dock ej säkert rätt ÄR LARGEST SCAFFOLD SAMMA SAK SOM LARGEST CONTIG??
 - genomes of närbesläktade arter
 
 ## Remove Repeats - DNA
