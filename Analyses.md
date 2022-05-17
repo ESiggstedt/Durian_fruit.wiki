@@ -164,4 +164,4 @@ In figure 9 the heat map can be seen. On the y-axis there are the 15 genes with 
 
 _Figure 10. PCA from the read counting._
 
-In figure 10 of the PCA there can be seen that the sample from stem, root and leaf are close to each other. That means that the variance between these are lower. While for the four samples of aril and the three samples from aril Monthong, the data point are more far away from each others. This means that there are more variance between these samples, and that can therefore be an indication that there are differences in how genes are expressed in the aril between different fruit individuals.
+In figure 10 of the PCA there can be seen that the sample from stem, root and leaf are close to each other. That means that the variance between these are lower. While for the four samples of aril and the three samples from aril Monthong, the data point are more far away from each others. This means that there are more variance between these samples, and that can therefore be an indication that there are differences in how genes are expressed in the aril between different samples.
