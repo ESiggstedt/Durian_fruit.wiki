@@ -102,6 +102,12 @@ In figure 7 the statistics from the report of the assembly evaluation can be see
 
 Also the number of contigs can be inspected, which preferably should be as few as possible. In this analysis they were 610, compared to the article were they were around 3700. But since the length of the assembly is quite small in comparison to in the article, this might not say so much as fewer contigs are not good if they are not enough to cover up for the whole genome.
 
+<img width="400" alt="Skärmavbild 2022-05-17 kl  13 43 11" src="https://user-images.githubusercontent.com/78079034/168803178-96c07c84-b81d-4f14-b92f-5c8a8f6c4f37.png">
+
+_Figure 8. Plot of GC content from the assembly evaluation._
+
+In figure 8 the GC content can be seen from the assembly evaluation. In the figure there is only one peak, which is somewhat a normal distribution, which is an indication that there are no contamination and that is looks good.
+
 - largest contig, visar att man kan sätta ihop ngt stort, dock ej säkert rätt ÄR LARGEST SCAFFOLD SAMMA SAK SOM LARGEST CONTIG??
 - genomes of närbesläktade arter
 
@@ -127,7 +133,7 @@ These commands can also be seen out commented in the script with the braker comm
 The result from this structural annotation were used for the differential expression in the software HTSeq.
 
 ## Function Annotation
-To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. The corrected assembly were used as input to eggNOGmapper. In this software several options are possible, for this analysis diamond blastp were used, which is also the default. WHY DIAMOND BLASTP???? In the command a flag was used to specify the type of sequence the input data is, this one was set to "genome". The result from the functional analysis were used to see a suggested function for an interesting gene, more about that further in the analysis description. 
+To do a functional annotation the software eggNOGmapper were used, which were run with the script Functional_analysis.sh. The corrected assembly were used as input to eggNOGmapper. In this software several options are possible, for this analysis diamond blastp were used, which is also the default. In the command a flag was used to specify the type of sequence the input data is, this one was set to "genome". The result from the functional analysis were used to see a suggested function for an interesting gene, more about that further in the analysis description. 
 
 ## Differential Expression Analysis
 ### HTSeq
