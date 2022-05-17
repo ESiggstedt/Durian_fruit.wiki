@@ -1,6 +1,6 @@
 This command is used before all the analyses to load the bioinformatic tools to be able to load other modules, but it is already included in the scripts:
 ```Module load bioinfo-tools```.
-All the scripts referred to in this page can be found in the code tab in this repository.
+All the scripts referred to in this page can be found in the code tab in this repository, and all of them are used with sbatch in case of no other information.
 
 # Preprocessing
 One scaffold is chosen to use during the project, which is the scaffold labeled with "10" in this case.
