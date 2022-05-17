@@ -100,7 +100,7 @@ _Figure 7. Statistics from the report of the assembly evaluation._
 
 In figure 7 the statistics from the report of the assembly evaluation can be seen. These values can be compared to values from a reference genome of the same scaffold used here (scaffold 10). A high N50 value is good, as well as the number of contigs preferably should be as few as possible. The genome size of the assembly should also be as close as possible to the actual genome size, which in the article is estimated to be 800 Mb, but since we are only analysing one scaffold that comparison it not applicable for this analysis.
 
-<img width="400" alt="Skärmavbild 2022-05-17 kl  13 43 11" src="https://user-images.githubusercontent.com/78079034/168803178-96c07c84-b81d-4f14-b92f-5c8a8f6c4f37.png">
+<img width="700" alt="Skärmavbild 2022-05-17 kl  13 43 11" src="https://user-images.githubusercontent.com/78079034/168803178-96c07c84-b81d-4f14-b92f-5c8a8f6c4f37.png">
 
 _Figure 8. Plot of GC content from the assembly evaluation._
 
@@ -141,11 +141,11 @@ DESeq2 is a package used in R with RStudio. The code for this can be found in th
 
 **Heat map**
 
-<img width="900" alt="Skärmavbild 2022-05-16 kl  14 00 57" src="https://user-images.githubusercontent.com/78079034/168588173-7782aa37-ba61-4d57-bad1-aadf974bde2d.png">
+<img width="750" alt="Skärmavbild 2022-05-16 kl  14 00 57" src="https://user-images.githubusercontent.com/78079034/168588173-7782aa37-ba61-4d57-bad1-aadf974bde2d.png">
 
 _Figure 9. Heat map from the read counting, showing the 15 genes with most variance._
 
-<img width="700" alt="Skärmavbild 2022-05-17 kl  14 29 37" src="https://user-images.githubusercontent.com/78079034/168810999-12107de9-ee0b-45a2-9f17-34e6ecf40065.png">
+<img width="850" alt="Skärmavbild 2022-05-17 kl  14 29 37" src="https://user-images.githubusercontent.com/78079034/168810999-12107de9-ee0b-45a2-9f17-34e6ecf40065.png">
 
 _Table 1. Table with the genes of interest and their annotated function._
 
