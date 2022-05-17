@@ -137,7 +137,14 @@ The software HTSeq were used to count the mapping reads to genomic features. To 
 
 ### DESeq2
 
-DESeq2 is a package used in R with RStudio. The code for this can be found in the file DeSeq2.R. Using DESeq2 a heat map and a PCA are performed with the read counting as input, the results can be seen below.
+DESeq2 is a package used in R with RStudio. It is installed using this command:
+```
+if (!require("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("DESeq2")
+```
+
+The code for doing the analysis can be found in the file DeSeq2.R. Using DESeq2 a heat map and a PCA are performed with the read counting as input, the results can be seen below.
 
 **Heat map**
 
