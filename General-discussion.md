@@ -1,12 +1,8 @@
 _Any general thoughts_
 * _discussions_
 * _speculation_
-* _etc_
 _that you may have about the project and your overall results_
 _the biological interpretations and conclusions of your results._
 
-- transcription factor
-- metionin
-- varför vissa är röda men inte hittas
-- stor skilland i antal i count
-<img width="658" alt="Skärmavbild 2022-05-17 kl  15 02 54" src="https://user-images.githubusercontent.com/78079034/168817088-a62189f4-3abf-4b0d-8bab-fcfdce8e8fd6.png">
+
+The two genes that were found to have a function and being differently expressed in different samples (and therefore also in different tissues) were g1502 and g653. The g1502 were functionally annotated to methionine, while g653 were annotated to be a transcription factor. In the article _The draft genome of tropical fruit durian (Durio zibethinus_ by Teh, Lim et. al. they state that there could be an association between ripening and the odor of the fruit since methionine has a central role in these properties. In the article there is also mentioned a couple of transcription factors that regulate ripening-related genes. Therefore the gene for transcription factor can be related to the ripening, and therefore the odor, but it is hard the say since there is not stated which transcription factor it is in the investigated gene. A lot more factors are mentioned as involved in the article, but these two were the ones that were found in this analysis. The reason to that only two genes were identified in the analysis can be due to bias in the genome assembly. A bias in the genome assembly can lead to a bad counting of reads with htseq. That could for example lead to that genes with a lot of variance are not identified and instead genes with less variance are in represented in the heat map. For some of the genes (that were not found in the annotation) there were only 1 counting difference even if the heat map showed according to the color difference between samples of the darkest red to the brightest blue which should indicate a larger variance. Also most of the genes in the heat map could not be found in the functional analysis, this can be because the identified gene is only a hypothetical gene which actually is no gene. Or it can be because there are no hits in the databases used during the functional annotation as the gene has never been annotated before. This can mean that the genes in the heat map have an important function for the odur or other characteristics of the fruit, or maybe they don't. 
