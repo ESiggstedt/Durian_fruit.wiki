@@ -142,12 +142,10 @@ DESeq2 is a package used in R with RStudio. The code for this can be found in th
 
 <img width="900" alt="Skärmavbild 2022-05-16 kl  14 00 57" src="https://user-images.githubusercontent.com/78079034/168588173-7782aa37-ba61-4d57-bad1-aadf974bde2d.png">
 
-_Figure 8. ._
+_Figure 8. Heat map from the read counting, showing the 15 genes with most variance._
 
 **PCA**
 
 <img width="700" alt="Skärmavbild 2022-05-16 kl  13 58 30" src="https://user-images.githubusercontent.com/78079034/168587795-29f091c2-058e-4947-8126-d7eb1e715be8.png">
 
-_Figure 9. ._
-
-Titta i htseq filen vilken det är många av, ta numret där och sök i structural annotation, sen ta numret där och sök med grep "tig00000226_pilon" Functional_annotations.emapper.annotations i functional annotation. Kan visa i kolumner med -S flagga på less.
+_Figure 9. PCA from the read counting._
